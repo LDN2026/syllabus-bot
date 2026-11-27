@@ -54,7 +54,7 @@ if st.session_state.prof_unlocked:
         {student_email}
         """
         reply = client.models.generate_content(
-            model="gemini-3.8-flash",
+            model="gemini-3.5-flash-lite",
             contents=email_prompt,
             config=types.GenerateContentConfig(temperature=0.3),
         )
