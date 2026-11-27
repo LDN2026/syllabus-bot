@@ -20,7 +20,7 @@ SYLLABUS:
 {syllabus_text}
 """
 
-st.subheader("💬 Ask Mr.Syllabi")
+st.subheader("💬 Ask Mr. Syllabi")
 
 # Compact scrollable chat box so it fits neatly on the right side of Canvas
 chat_box = st.container(height=420, border=True)
