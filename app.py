@@ -6,7 +6,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Mr. Syllabi", layout="centered")
 
-with open("syllabus.txt", "r", encoding="utf-8") as f:
+with open("syllabus-1412.txt", "r", encoding="utf-8") as f:
     syllabus_text = f.read()
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
