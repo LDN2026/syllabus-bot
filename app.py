@@ -40,7 +40,7 @@ if prompt := st.chat_input("Ask a question about the syllabus..."):
 
     with st.chat_message("assistant"):
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=prompt,
             config=types.GenerateContentConfig(
                 system_instruction=bot_rules,
