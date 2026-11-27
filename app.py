@@ -10,16 +10,24 @@ st.set_page_config(page_title="Mr. Syllabi", layout="centered")
 course_id = st.query_params.get("course", "chem1412").lower()
 
 COURSES = {
+    "chem1111": {
+        "name": "General Chemistry I Lab (CHEM 1111)",
+        "file": "chem1111.txt",
+    },
+    "chem1311_f": {
+        "name": "General Chemistry I - Friday (CHEM 1311_F)",
+        "file": "chem1311_f.txt",
+    },
+    "chem1311_mw": {
+        "name": "General Chemistry I - Mon/Wed (CHEM 1311_MW)",
+        "file": "chem1311_mw.txt",
+    },
     "chem1412": {
         "name": "General Chemistry II (CHEM 1412)",
         "file": "chem1412.txt",
     },
-    "chem1411": {
-        "name": "General Chemistry I (CHEM 1411)",
-        "file": "chem1411.txt",
-    },
-    # Add more courses right here anytime!
 }
+
 
 locked_id = course_id if course_id in COURSES else "chem1412"
 current_course = COURSES[locked_id]
