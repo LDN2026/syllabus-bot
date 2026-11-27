@@ -1,0 +1,630 @@
+Keyword search
+Search
+General Chemistry II-10138
+Top
+Course Meetings
+Welcome and Instructor Information
+Course Overview
+Core Curriculum Objectives (CCOs)
+Student Learning Outcomes and Objectives
+Departmental Practices and Procedures
+Instructional Materials and Resources
+Course Requirements
+Instructor's Practices and Procedures
+HCC Policies and Information
+Course Calendar
+Additional Information
+Houston City College logo
+Instructional Services · Life and Natural Sciences · Chemistry
+
+General Chemistry II-10138CHEM-1412
+RT 2026 Section 439 4 Credits 01/12/2026 to 05/10/2026 Modified 07/29/2026
+Our Vision
+Houston City College will deliver relevant, high-quality education and training, ensuring success for all students, our community, economy and beyond. About HCC
+ Course Meetings
+Meeting Days
+Mondays/Wednesdays
+
+Meeting Times
+11 a.m.- 1:50 p.m
+
+Meeting Location
+Mondays - WWH 403
+
+Wednesdays - WWH 414
+
+ Welcome and Instructor Information
+Instructor: Dr. Dongning Sarah Lu
+Email: dongning.lu@hccs.edu
+Office: Central Campus, LHSB 313
+Phone: 713-718-2536
+What's Exciting About This Course
+Chemistry is known as the “central science.” I hope you will learn what this means and how chemistry impacts our daily lives and the world around us. In time, you will gain an appreciation for how chemistry overlaps with other sciences and share my passion for this subject. 
+
+My Personal Welcome
+Welcome to General Chemistry II —I’m delighted that you have chosen this course. One of my passions is to know as much as I can about General Chemistry, and I can hardly wait to pass that on. I will present the information in the most exciting way I know, so that you can grasp the concepts and apply them now and hopefully throughout your life. As you read and wrestle with new ideas and facts that may challenge you, I am available to support you. The fastest way to reach me is by my HCC email. The best way to really discuss issues is in person and I’m available before/after the classes to tackle any questions you might have. My goal is for you to walk out of the course with a better understanding of chemistry. So please visit me or contact me whenever you have a question. In this course you will earn about General principles, problems, fundamental laws, and theories. Course content provides a foundation for work in advanced chemistry and related sciences.
+
+Preferred Method of Contact
+You may reach me via HCC email, Eagle Online Canvas email, or phone. Please allow sufficient time for a response. I try to reply between 24-48 hours. Please do not wait until the last minute to make an important or urgent request.
+
+Office Hours
+By appointment.
+ Course Overview
+Course Description
+This course is intended for students majoring in one of the physical sciences or life sciences, engineering, or for students who are pursuing pre-professional programs in medicine, dentistry, pharmacy, veterinary medicine, or other health programs. The course is also beneficial to students who are preparing themselves for higher level science courses in their respective curricula.
+
+Continuation of CHEM 1411 (1311/1111). Topics include solutions, chemical kinetics, equilibrium and equilibrium phenomena in aqueous solution, acids and bases, pH, thermodynamics, electrochemistry, nuclear chemistry, organic chemistry, and biochemistry. This course satisfies the Life and Physical Sciences or Component Area Option of the HCC core.
+ 
+
+Requisites
+This course requires college-level reading and writing skills. Research indicates that you are most likely to succeed if you have already taken prerequisites to the course. They are CHEM 1411 or CHEM 1311 and 1111; must be placed into college-level reading (or take GUST 0342 as a co-requisite) and be placed into MATH 0312 (or higher) and be placed into college-level writing (or take ENGL 0310/0349 as a co-requisite).
+Please carefully read and consider the repeater policy in the HCCS Student Handbook.
+
+ 
+
+Department Website
+https://www.hccs.edu/programs/areas-of-study/science-technology-engineering--math/chemistry/
+
+ Core Curriculum Objectives (CCOs)
+The HCCS Chemistry Discipline Committee has specified that the course address the following core objectives:
+
+Reading/ Writing: Students will engage in reading and writing activities through the laboratory exercises by reading labs prior to class, completing pre-lab activities, and writing results in lab reports, providing an understanding of chemical concepts observed in the lab. In the lecture portion of the course, students will meet this objective via required/optional readings of the textbook and class notes as well as practice exercises geared towards mastery of content.
+Speaking/Listening: Students will learn to communicate significant lab findings with their peers as well as the instructor by asking (speaking) and answering (listening) questions throughout the experiment. Students will also have opportunities to ask questions and express ideas with the instructor while listening to lecture topics and engaging in meaningful discussion.
+Critical Thinking: Students will demonstrate a deeper understanding of chemical concepts by completing labs, collecting data and analyzing results, and drawing conclusions. Connections to broader chemical topics may also be made. Students will demonstrate understanding of chemical concepts through studying chemical theory and calculations and solving both conceptual and mathematical problems. As the course is comprehensive, content will build on itself and connections to broader chemical topics may also be made. 
+Computer/Information Literacy: Students will engage in utilization of computer and written references as resources as they prepare for and complete lab reports and lecture content. A course LMS is also utilized.
+ Student Learning Outcomes and Objectives
+Program Student Learning Outcomes (PSLOs) for all CHEM Courses
+Can be found at http://learning.hccs.edu/programs/chemistry   
+
+Course Student Learning Outcomes (CSLOs) for CHEM 1412
+SLO 1. Distinguish between the different ways of measuring concentrations of solutions, and relate concentration to the colligative properties of solutions.
+
+SLO 2. Determine and analyze the rates of chemical reactions.
+
+SLO 3. Write equilibrium constant expressions for chemical reactions and calculate the value of the equilibrium constant and the concentration of reactants and products at equilibrium.
+
+SLO 4. Demonstrate proficiency in acid-base and solubility product calculations.
+
+SLO 5. Express the three laws of thermodynamics and interrelate the enthalpy, free energy and equilibrium constant for the reaction.
+
+SLO 6. Based on the principles of oxidation and reduction, balance oxidation-reduction reactions, calculate cell potentials of voltaic cells based on oxidation-reduction reactions, and make quantitative calculations based on electrolysis.
+
+SLO 7. Identify modes of radioactive decay, balance nuclear reactions, calculate energy changes associated with nuclear reactions, and relate quantities of radioactive elements with time based on the kinetics of nuclear processes.
+
+SLO 8. Classify, name, and draw the structure of basic organic compounds.
+
+Learning Objectives for each CSLO can be found at Learning Objectives for CHEM 1412.
+
+ 
+
+ Departmental Practices and Procedures
+This course is lecture and lab combined course. A comprehensive final exam for the lecture component is required. Successful completion of the lab is required to earn credit for the course.
+
+Safety rules outlined in the Lab Safety Agreement and/or by the instructor must be always observed in the lab. 
+
+Students who do not attend a lab session cannot receive any credit for that session for any portion of their lab (report, prelab, or post lab). Next, students who do attend class and do not submit a lab report cannot earn partial credit for the lab by only submitting parts (i.e. prelab and/or post lab). 
+
+For electronic submissions of assignments via email or Canvas, students are responsible for doubling checking the upload was successfully completed PRIOR to the due date. 
+
+ 
+
+ 
+
+Department Specific Instructor and Student Responsibilities
+As your Instructor, it is my responsibility to:
+
+Provide the grading scale and detailed grading formula explaining how student grades are to be derived
+Facilitate an effective learning environment through class activities, discussions, and lectures
+Provide a description of any special projects or assignments
+Inform students of policies such as attendance, withdrawal, tardiness and make up
+Provide the course outline and class calendar which will include a description of any special projects or assignments
+Arrange to meet with individual students before and after class as required
+ 
+
+To be successful in this class, it is the student’s responsibility to:
+
+Attend “online” class and participate in class discussions and activities
+Read and comprehend the textbook and instructor notes
+Complete the required assignments and exams
+Practice problems
+Ask for help in a timely manner when there is a question or problem
+Keep copies of all paperwork, including this syllabus, handouts, and all assignments
+Keep up with your grades which will be posted in the Canvas Gradebook
+Attain a raw score of at least 70% on all assignments
+Take the final exam during the designated testing period
+Be aware of and comply with academic honesty policies in the HCCS Student Handbook
+Program-Specific Student Success Information
+Expect to spend at least twice as many hours per week outside of class as you do in class studying the course content.  Additional time will be required for written assignments.  The assignments provided will help you use your study hours wisely.  Successful completion of this course requires a combination of the following:
+
+Reading the textbook
+Attending class in person and/or online
+Completing assignments
+Participating in class activities
+There is no short cut for success in this course; it requires reading (and probably re-reading) and studying the material using the course objectives as your guide.
+
+ Instructional Materials and Resources
+Instructional Materials
+The HCC Online Bookstore provides searchable information on textbooks for all courses.  Check with your instructor before purchasing textbooks because the book might be included in your course fees.
+
+Add Instructional Materials Here
+
+Pearson +eBook: Brown/LeMay Central Science 15e
+Author: Brown LeMay
+Publisher: Pearson Education
+ISBN: 9780137542970
+Availability: eBook
+ Course Requirements
+As with any three-hour course, expect to spend at least six hours per week outside of class reading and studying the material.  I will provide assignments to help you use those six hours per week wisely.  Additional time will be required for written assignments.  Successful completion of this course requires a combination of reading the textbook, power points, practice exams, and course videos, completing assignments in Eagle Online, and submit the exams on time.  There is no short cut for success in this course; it requires reading, solving problems and studying the material using the course objectives as your guide.
+
+Assignments, Exams, and Activities
+Types of evaluations and related weights
+Type	Weight	Topic	Notes
+Exams	20%	Exam 1	
+Chapter 13-15
+
+Exams	20%	Exam 2	
+Chapter 16-17
+
+Exams	20%	Exam 3	
+Chapter 19-21
+
+Final Exam	20%	Final Exam	
+Comprehensive
+
+Labs	20%	Lab Reports	
+All labs in total.
+
+Extra Credit	1%	EGLS3 course evaluation	
+ Instructor's Practices and Procedures
+Incomplete Policy
+In order to receive a grade of Incomplete (“I”), a student must have completed at least 85% of the work in the course. In all cases, the instructor reserves the right to decline a student’s request to receive a grade of Incomplete.
+
+Missed Assignments/Make-Up Policy
+NO LATE ASSIGNMENTS WILL BE ACCEPTED -- that is to be fair to students who completed their assignments on time.
+
+Make-up exams will not be given, so make every effort to take the exams on their scheduled dates. In the event that you must miss a regular exam, I will count the grade made on the final exam as the grade for the missed exam (for one missed exam only), and calculate the final course grade accordingly. If you do not miss any of the regular exams, I will replace your lowest exam score with your final exam score if the final exam grade is higher. This is intended to provide you a "second chance" if you do not do well on a particular exam. A grade received due to scholastic dishonesty can’t be replaced. There is no retake exam for this course.
+
+Academic Integrity
+You are expected to be familiar with the University's Policy on Academic Honesty, found in the catalog. Students are responsible for conducting themselves with honor and integrity in fulfilling course requirements. Disciplinary proceedings may be initiated by the college system against a student accused of scholastic dishonesty. Penalties can include a grade of "0" or "F" on the particular assignment, failure in the course, academic probation, or even dismissal from the college Penalties and/or disciplinary proceedings may be initiated by College System officials against a student accused of scholastic dishonesty.  Student who is caught cheating will receive a grade of zero for that exam with no exceptions and may be administratively withdrawn from the class. “Scholastic dishonesty”: includes, but is not limited to, cheating on a test, plagiarism, and collusion. There is a Zero tolerance for any type of academic dishonesty.  Please see the following link for further information: Student Handbook
+
+Here’s the link to the HCC information about academic integrity (Scholastic Dishonesty and Violation of Academic Scholastic Dishonesty and Grievance):
+
+https://www.hccs.edu/about-hcc/procedures/student-rights-policies--procedures/student-procedures/
+
+Attendance Procedures
+It is recommended that you log onto Canvas daily for messages, announcements, and Grades. Please pay particular attentions to exam dates and times because there is no make-up! A working computer with access to the internet is critical for this course. There may be some programs and or links which may not be viewable from a smartphone or tablet. HCCS Open Lab locations may be used to access the Internet and Eagle Online Canvas. It is recommended that you USE FIREFOX OR CHROME AS YOUR BROWSER.
+
+Last Day to withdraw:  October 23 by 4:30 pm
+
+Instructor’s Course-Specific Information
+Exams
+Three exams and one Departmental Final Exam will be administered throughout the semester. Each exam will be concentrated with specific chapters, and final exam will be comprehensive. Please follow the course schedule for each exam. Make-up exams will NOT be given, so please make every effort to take the exams on their scheduled dates. Exams are to be taken without collusion, or collaboration with other persons, and or reference materials.  Exam formula sheet will be embedded in the exam.
+
+All Exams will be taken in person during the class meeting time on each exam day. There are NO make-up exams and you are allowed only one(1) attempt. Each exam is composed of 25 multiple choice questions and must be completed within 120 mins. Exam scores will be posted in the Canvas gradebook. Each exam is worth 20% of your grade.
+
+The Departmental Final Exam will be given in person on May 4th during the class meeting time. The departmental Final exam is worth 25% of your grade. Students who miss the final exam without discussing their absence with the instructor in advance or within 24 hours afterward will receive a final exam grade of zero and a course grade of F. The Departmental Final Exam set to two hours per department policy. Students are not allowed to leave the classroom while taking the exam. Please use the rest room before you come to take the exam. You will need a scantron, pencil and a nonprogrammable scientific calculator (Programmable calculators, such as the TI 83 Plus, are not allowed during exams!) for each exam, including the final. Cellphones cannot be used as calculators. Make-up exams will NOT be given, so please make every effort to take the exams on their scheduled dates.
+
+ 
+
+Policy Regarding Making Up Missed Assignments
+Make-up exams will not be given, so make every effort to take the exams on their scheduled dates. In the event that you must miss a regular exam, I will count the grade made on the final exam as the grade for the missed exam (for one missed exam only), and calculate the final course grade accordingly. If you do not miss any of the regular exams, I will replace your lowest exam score with your final exam score if the final exam grade is higher. This is intended to provide you a "second chance" if you do not do well on a particular exam. A grade received due to scholastic dishonesty can’t be replaced. There is no retake exam for this course.
+
+ 
+
+Laboratories
+Each lab will be graded on a 100 point scale. The average of all labs will count towards 20% of the overall course grade. See syllabus for schedule of experiments. Experiments will be performed in groups of three to four students. Students should arrive at the lab on time with their lab manual. Students are required to read through the experiment and complete the selected pre-lab assignment in order to be able to participate in each experiment. The selected pre-lab assignment for each lab will be posted under ”Announcements” on Canvas, please check the question numbers before you do the pre-lab assignment.
+There will be point deduction for tardiness (>15 min), early departure without finishing the lab or instructor’s approval, not cleaning up the lab benches and hoods, dumping chemicals in sinks/trash cans, excessive chemical usage, and safety violations. Each student should arrive at the lab on time and in proper lab attire, with his or her lab manual and come prepared. After 30 minutes, the lab door will be shut and no admittance will be possible.
+You need to submit the entire lab report (including selected pre-lab questions, selected post-lab questions and report sheets) Write out all your answers in your lab manual as usual. Please scan each page of your work and combine them to generate a .pdf file (using Google Drive). Once your file(s) are ready, click the 'Assignments' link on the left, or choose the specific lab assignment you want to submit (detailed instructions are provided on Canvas).
+Each lab report must be completed individually--no copying. Any copied lab report will be given a grade of zero (0) for all parties involved. The lab report should be turned in a week after it is finished. NO LATE ASSIGNMENTS WILL BE ACCEPTED -- that is to be fair to students who completed their assignments on time and reward your preparation for lab.
+Lab safety will be reviewed before the first lab. Each student will then sign a statement affirming his or her commitment to following safe procedures in the laboratory, and turn the form in to the instructor. Be especially aware of the need for adequate eye protection and proper dress in the laboratory.
+Safety goggles must be worn at all times during the laboratory period
+No food or drinks are allowed in the lab
+Open-toed shoes and shorts should not be worn in the lab
+Lab coat is highly recommended in the lab
+Admission to the lab may be denied for violation of any of these rules
+Devices
+A Nonprogrammable scientific calculator is required in this course. 
+
+Faculty-Specific Information Regarding Canvas
+The lecture materials of CHEM 1412 are posted on Eagle Online Canvas. All of the course supporting materials (PowerPoints, Practice Exams, Lecture Videos and Laboratory Materials) are uploaded on Canvas course modules.
+
+PowerPoints: vivid lecture presentation to help you learning.
+
+Practice Exams: through those practice questions, find out something you don’t understand. Redo those questions many times as you can.
+
+Lecture Videos: watch the live videos will greatly help you to understand materials.
+
+Laboratory Materials: demonstration videos and instructions on how to finish your lab reports.
+
+HCCS Open Lab locations may be used to access the Internet and Canvas.  For best performance, Canvas should be used on the current or first previous major release of Chrome, Firefox, Edge, or Safari. Because it's built using web standards, Canvas runs on Windows, Mac, Linux, iOS, Android, or any other device with a modern web browser. 
+
+Canvas only requires an operating system that can run the latest compatible web browsers. Your computer operating system should be kept up to date with the latest recommended security updates and upgrades.  
+
+Instructional Modalities
+In-Person (P)
+Face-to-face course with scheduled dates and times
+
+Social Justice Statement
+Houston Community College is committed to furthering the cause of social justice in our community and beyond. HCC does not discriminate on the basis of race, color, religion, sex, gender identity and expression, national origin, age, disability, sexual orientation, or veteran status. I fully support that commitment and, as such, will work to maintain a positive learning environment based upon open communication, mutual respect, and non-discrimination. In this course, we share in the creation and maintenance of a positive and safe learning environment. Part of this process includes acknowledging and embracing the differences among us in order to establish and reinforce that each one of us matters.  I appreciate your suggestions about how to best maintain this environment of respect. If you experience any type of discrimination, please contact me and/or the Office of Institutional Equity at 713-718-8271.
+
+ HCC Policies and Information
+HCC Grading System
+HCC uses the following standard grading system:
+
+Grade
+
+Grade Interpretation
+
+Grade Points
+
+A
+
+Excellent (90-100)
+
+4
+
+B
+
+Good (80-89)
+
+3
+
+C
+
+Fair (70-79)
+
+2
+
+D
+
+Passing (60-69), except in developmental courses.
+
+1
+
+F
+
+Failing (59 and below)
+
+0
+
+FX
+
+Failing due to non-attendance
+
+0
+
+W
+
+Withdrawn
+
+0
+
+I
+
+Incomplete
+
+0
+
+AUD
+
+Audit
+
+0
+
+IP
+
+In Progress. Given only in certain developmental courses. A student must re-enroll to receive credit.
+
+0
+
+COM
+
+Completed. Given in non-credit and continuing education courses.
+
+0
+
+Link to Policies in Catalog and Student Handbook
+Here’s the link to the HCC Catalog and Student Handbook: HCC Catalog
+
+In it you will find information about the following:
+
+Academic Information
+Academic Support
+Attendance, Repeating Courses, and Withdrawal
+Career Planning and Job Search
+Childcare
+Ability Support Services
+Electronic Devices
+Equal Educational Opportunity
+Financial Aid TV (FATV)
+General Student Complaints
+Grade of FX
+Incomplete Grades
+International Student Services
+Health Awareness
+Libraries/Bookstore
+Police Services & Campus Safety
+Student Life at HCC
+Student Rights and Responsibilities
+Student Services
+Testing
+Transfer Planning
+Veteran Services
+Link to HCC Academic Integrity Statement
+HCC Student Conduct (scroll down to subsections)
+
+Campus Carry Link
+Here’s the link to the HCC information about Campus Carry:
+
+HCC Campus Carry
+
+HCC Email Policy
+When communicating via email, HCC requires students to communicate only through the HCC email system to protect your privacy. If you have not activated your HCC student email account, you can go to HCC Eagle ID and activate it now. You may also use Canvas Inbox to communicate.
+
+Office of Equal Opportunity and Title IX
+Use the following link to access the HCC Office of Equal Opportunity and Title IX:
+
+HCC OEO Title IX
+
+Ability Services
+HCC strives to make all learning experiences as accessible as possible. If you anticipate or experience academic barriers based on your disability (including long and short term conditions, mental health, chronic or temporary medical conditions), please meet with a campus Abilities Counselor as soon as possible in order to establish reasonable accommodations. Reasonable accommodations are established through an interactive process between you, your instructor(s) and Ability Services. It is the policy and practice of HCC to create inclusive and accessible learning environments consistent with federal and state law. For more information, please go to the following website: HCC Accommodations
+
+Title IX
+Houston City College is committed to cultivating an environment free from inappropriate conduct of a sexual or gender-based nature including sex discrimination, sexual assault, sexual harassment, and sexual violence. Sex discrimination includes all forms of sexual and gender-based misconduct and violates an individual’s fundamental rights and personal dignity. Title IX prohibits discrimination on the basis of sex-including pregnancy and parental status in educational programs and activities. If you require an accommodation due to pregnancy please contact an Abilities Services Counselor. The Director of EEO/Compliance is designated as the Title IX Coordinator and Section 504 Coordinator. All inquiries concerning HCC policies, compliance with applicable laws, statutes, and regulations (such as Title VI, Title IX, and Section 504), and complaints may be directed to:
+
+Sandra Jacobson, J.D., M.Ed., SHRM-SCP
+Interim Director of EEO and Compliance/Title IX and ADA/Section 504 Coordinator
+Office of Equal Opportunity and Title IX
+3100 Main, 7th Floor
+Houston, TX 77002
+(713) 718-8271
+hcc.oeotix@hccs.edu 
+HCC OEO Title IX Website
+
+Mandatory Reporters
+Under Texas Education Code 51.252 (formerly known as Senate Bill 212), HCC Instructors are mandatory reporters of sexual harassment, dating violence (domestic violence), sexual assault, and stalking. All instructors are required by law to report to the College’s Title IX coordinator or Deputy Title IX coordinator all reports disclosed to them relating to sexual harassment, dating violence (domestic violence), sexual assault, and stalking alleged to have been committed by or against a person who was a student enrolled at or an employee of the institution at the time of the incident. Instructors are required by law to include all the information they know about the incident, including the name of the student(s), in the report to the College’s Title IX coordinator or deputy Title IX coordinator.
+
+Office of the Dean of Students
+Contact the office of the Dean of Students to seek assistance in determining the correct complaint procedure to follow or to identify the appropriate academic dean or supervisor for informal resolution of complaints.
+
+HCC Dean of Students
+
+Student Success
+Expect to spend at least twice as many hours per week outside of class as you do in class studying the course content. Additional time will be required for written assignments. The assignments provided will help you use your study hours wisely. Successful completion of this course requires a combination of the following:
+
+Reading the textbook
+Attending class in person and/or online
+Completing assignments
+Participating in class activities
+There is no short cut for success in this course; it requires reading (and probably re-reading) and studying the material using the course objectives as a guide.
+
+Canvas Learning Management System
+Canvas is HCC’s Learning Management System (LMS), and can be accessed at the following URL:
+
+HCC Eagle Online - Canvas
+
+HCCS Open Lab locations may be used to access the Internet and Canvas. For best performance, Canvas should be used on the current or first previous major release of Chrome, Firefox, Edge, or Safari. Because it's built using web standards, Canvas runs on Windows, Mac, Linux, iOS, Android, or any other device with a modern web browser. 
+
+Canvas only requires an operating system that can run the latest compatible web browsers. Your computer operating system should be kept up to date with the latest recommended security updates and upgrades.  
+
+ 
+
+HCC Online Information and Policies
+Here is the link to information about HCC Online classes, which includes access to the required Online Information Class Preview for all fully online classes: HCC Online
+
+Scoring Rubrics, Sample Assignments, etc.
+Look in Canvas for the scoring rubrics for assignments, samples of class assignments, and other information to assist you in the course:  HCC Eagle Online - Canvas
+
+Instructor and Student Responsibilities
+As your Instructor, it is my responsibility to:
+
+Provide the grading scale and detailed grading formula explaining how student grades are to be derived
+Facilitate an effective learning environment through learner-centered instructional techniques
+Provide a description of any special projects or assignments
+Inform students of policies such as attendance, withdrawal, tardiness, and making up assignments
+Provide the course outline and class calendar that will include a description of any special projects or assignments
+Arrange to meet with individual students during office hours, and before and after class as required
+As a student, it is your responsibility to:
+
+Attend class in person and/or online
+Participate actively by reviewing course material, interacting with classmates, and responding promptly in your communication with me
+Read and comprehend the textbook
+Complete the required assignments and exams
+Ask for help when there is a question or problem
+Keep copies of all paperwork, including this syllabus, handouts, and all assignments
+Be aware of and comply with academic honesty policies in the HCCS Student Handbook
+Sensitive or Mature Course Content
+In this college-level course, we may occasionally discuss sensitive or mature content. All members of the classroom environment, from your instructor to your fellow students, are expected to handle potentially controversial subjects with respect and consideration for one another’s varied experiences and values.
+
+EGLS3
+The EGLS3 (Evaluation for Greater Learning Student Survey System) will be available for most courses near the end of the term but before finals. Results are confidential and will be available to faculty and division chairs after the end of the term, after grades are due. Confidential means that responses to the survey will not be associated with your identity when provided to the faculty.
+
+Link to HCC EGLS3
+
+Housing and Food Assistance for Students
+If you are experiencing any hardship related to food, shelter, mental health, or other basic needs areas, please visit the Basic Needs page for resources (HCC Cares). You have the option to take the Basic Needs Questionnaire and ask to be contacted by a counselor for additional assistance or support (HCC Basic Needs). Furthermore, please notify the professor if you are comfortable doing so.
+
+Student Resources
+Tutoring
+HCC provides free and convenient academic support, in a large variety of subjects, to HCC students in both an online environment and in-person on campus. Tutoring is provided by HCC personnel in order to ensure that it is appropriate. Visit the HCC Tutoring Services website for more information at HCC Tutoring.
+
+Libraries
+The HCC Library System consists of 9 libraries and 6 Electronic Resource Centers (ERCs) that are inviting places to study and collaborate on projects. Librarians are available both at the libraries and online to show you how to locate and use the resources you need. The libraries maintain a large selection of electronic resources as well as collections of books, magazines, newspapers, and audiovisual materials. The portal to all libraries’ resources and services is the HCCS library web page at HCC Library.
+
+Supplementary Instruction
+Supplemental Instruction is an academic enrichment and support program that uses peer-assisted study sessions to improve student retention and success in historically difficult courses. Peer Support is provided by students who have already succeeded in completion of the specified course, and who earned a grade of A or B.  Find details at HCC Supplemental Instruction
+
+Resources for Students:
+HCC COVID-19 Information for Students
+
+Basic Needs Resources:
+HCC Cares Basic Needs Resources
+
+Student Basic Needs Application:
+HCC Basic Needs
+
+COVID-19
+Here’s the link to the HCC information about COVID-19:
+
+HCC COVID-19
+
+Instructional Modalities
+HCC offers many options for learning modalities and information may be obtained at HCC College Your Way.
+
+All students, regardless of their selected learning options, will still have access to the support available to help with their success, including tutoring, student life, basic needs support, career and employment services, counseling and ability services, and supplemental instruction. HCC also provides financial aid options. 
+
+In-Person (P)
+In-Person gives students the opportunity to participate in class in person.  
+
+Online on a Schedule (WS)
+Online on a Schedule allows students to take classes online, but at scheduled dates and times. Instead of visiting the campus for class, students log into the class online at the specified time they selected during registration. This gives students a safe and flexible learning option that allows for more interaction with professors and classmates without coming to campus. Access to a computer and WIFI are necessary to complete this class successfully.
+
+Online Anytime (WW)
+Online Anytime gives students the flexibility to complete coursework throughout the semester at times that works best for them. When a student enrolls in Online Anytime at the beginning of a semester, the course instructor will share pre-determined deadlines and requirements, along with the syllabus and full details of all assignments that must be completed to successfully finish the course. This option-most like a traditional online course -gives students the flexibility of completing coursework without visiting the campus. Access to a computer and WIFI is necessary to complete this class successfully.
+
+Hybrid (H)
+Hybrid provides students the opportunity to attend a lecture class meeting half-time in person and half-time remotely. 
+
+Hybrid Lab (HL)
+Hybrid Lab-Based courses will be conducted in person and remotely, allowing HCC students access to essential hands-on, skills-based learning experiences needed for success.   
+
+Copyright Statement
+In order to uphold the integrity of the academic environment and protect and foster a cohesive learning environment for all, HCC prohibits the unauthorized use of course materials. Materials shared in this course are based on my professional knowledge and experience as an instructor and are presented in an educational context for the students in the course. Authorized use of course materials is limited to personal study or educational uses. Material should not be shared, distributed, or sold outside the course without permission. Students are also explicitly forbidden in all circumstances from plagiarizing or appropriating course materials. This includes but is not limited to publicly posting quizzes, essays, or other materials. This prohibition extends not only during this course, but after. Sharing of the materials in any context will be a violation of the HCC Student Code of Conduct and may subject the student to discipline, as well as any applicable civil or criminal liability. Consequences for unauthorized sharing, plagiarizing, or other methods of academic dishonesty may range from a 0 on the specified assignment and/or up to expulsion from Houston City College. Questions about this policy may be directed to me, your instructor, or to the Manager of Student Conduct and Academic Integrity.
+
+Unauthorized Disclosure
+"Unauthorized disclosure" occurs when any student provides instructional materials and/or assessments to other students in violation of a clear prohibition by the instructor. Examples include: posting assessment items to online sites such as Chegg or CourseHero; asking exam questions in forums like Reddit or Yahoo Answers; discussions of confidential question using Wechat or GroupMe, etc. 
+
+Our Vision
+Houston City College will deliver relevant, high-quality education and training, ensuring success for all students, our community, economy and beyond.
+
+ Course Calendar
+ 
+
+Week
+
+Monday
+
+Wednesday
+
+1/12
+
+Syllabus and Orientation
+
+Exp. 1
+
+1/19
+
+No Class (MLK Day)
+
+Chapter 13
+
+1/26
+
+School Closed 
+
+Chapter 14
+
+2/2
+
+Chapter 14, continued; Chapter 15
+
+Chapter 15, continued
+
+2/9
+
+Exam 1 (Chapter 13-15)
+
+Chapter 16;  Exam 1 Q&A
+
+2/16
+
+No Class (Presidents’ Day)
+
+Chapter 16, continued
+
+2/23
+
+Chapter 16, continued
+
+Exp. 3
+
+3/2
+
+Chapter 17
+
+Chapter 17, continued
+
+3/9
+
+No Class (Spring Break)
+
+3/16
+
+Exam 2 (Chapter 16-17)
+
+Exp. 5;  Exam 2 Q&A
+
+3/23
+
+Chapter 19	Chapter 20
+3/30
+
+No Class
+
+Chapter 20, continued
+
+4/6
+
+Chapter 21
+
+Exp. 6
+
+ 4/13 
+
+Exam 3 (Chapter 19-21)
+
+Exp. 7;  Exam 3 Q&A
+
+ 4/20 
+
+Chapter 24;  Exp. 9
+
+Exp. 8
+
+4/27 
+
+Final Exam Review
+
+Final Exam Self-preparation
+
+5/4
+
+FINAL EXAM (comprehensive) 
+
+ 
+
+Note: Last Day to withdraw:  March 30 by 4:30 pm
+
+ 
+
+Syllabus Modifications
+The instructor reserves the right to modify the syllabus at any time during the semester and will promptly notify students in writing, typically by e-mail, of any such changes.
+
+ Additional Information
+Departmental/Program Information
+Please visit the chemistry program page for more about our degree offering, requirements, employment prospects and more.
+
+https://www.hccs.edu/programs/areas-of-study/science-technology-engineering--math/chemistry/
+
+ 
+
+Process for Expressing Concerns about the Course
+If you have concerns about any aspect of this course, please reach out to your instructor for assistance first. If your instructor is not able to assist you, then you may wish to contact the Department Chair. 
+
+Dr. Grace Zoorob, hcc.chemistry@hccs.edu; 713-718-5776
+
+
+ 
+
+Times are America/Chicago | 11:25 AM
+© 2026
