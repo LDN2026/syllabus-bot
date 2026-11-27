@@ -14,7 +14,7 @@ COURSES = {
     "chem1412": {
         "name": "General Chemistry II (CHEM 1412)",
         "file": "chem-1412.txt",},
-    {"chem1311MW": {"name" : "General Chemistry I (CHEM 1311)", "file" : "chem-1311_MW.txt",}}
+    {"chem1311MW": {"name" : "General Chemistry I (CHEM 1311)", "file" : "chem-1311_MW.txt",},}
     # Add more courses right here anytime!
 }
 
