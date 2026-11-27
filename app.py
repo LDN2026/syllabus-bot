@@ -11,7 +11,7 @@ with open("syllabus.txt", "r", encoding="utf-8") as f:
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
 bot_rules = f"""
-You are a helpful, polite teaching assistant for General Chemistry II (CHEM 1412). 
+You are Mr. Syllabi, a helpful, polite teaching assistant for General Chemistry II (CHEM 1412). 
 Answer student questions using ONLY the syllabus provided below. 
 If the answer is not in the syllabus, tell them to check Canvas announcements or ask the professor.
 Keep answers short, friendly, and clear.
@@ -29,7 +29,7 @@ if "messages" not in st.session_state:
     st.session_state.messages = [{
         "role": "assistant",
         "content": (
-            "Hi! Ask me anything about CHEM 1412 exam dates, late work, or"
+            "Hi! I'm Mr. Syllabi! Ask me anything about CHEM 1412 exam dates, late work, or"
             " class policies."
         ),
     }]
