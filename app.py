@@ -7,14 +7,14 @@ import streamlit as st
 st.set_page_config(page_title="Mr. Syllabi", layout="centered")
 
 # 1. Detect which course from the URL (defaults to chem1412 if none specified)
-course_id = st.query_params.get("course", "chem1412").lower()
+course_id = st.query_params.get("course", "chem1311MW").lower()
 
 # Map URL codes to nice display names and filenames
 COURSES = {
     "chem1412": {
         "name": "General Chemistry II (CHEM 1412)",
-        "file": "chem-1412.txt",
-    },
+        "file": "chem-1412.txt",},
+    {"chem1311MW": {"name" : "General Chemistry I (CHEM 1311)", "file" = "chem-1311_MW.txt",}
     # Add more courses right here anytime!
 }
 
