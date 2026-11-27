@@ -8,7 +8,7 @@ with open("syllabus.txt", "r", encoding="utf-8") as f:
     syllabus_text = f.read()
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
-SECRET_PIN = st.secrets.get("PROF_PIN", "1234")
+SECRET_PIN = st.secrets.get("PROF_PIN", "731228")
 
 # Track whether Professor Mode is unlocked
 if "prof_unlocked" not in st.session_state:
