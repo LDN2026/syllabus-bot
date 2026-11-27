@@ -27,7 +27,7 @@ if st.session_state.prof_unlocked:
     student_email = st.text_area("Paste the student's email here:", height=150)
     tone = st.selectbox(
         "Reply tone:",
-        ["Warm & helpful", "Polite but firm (cite syllabus policy)"],
+        ["Warm & helpful", "Polite but firm (cite syllabus policy)", "Concise and respectful", "Friendly"],
     )
 
     if st.button("Draft Reply") and student_email:
@@ -41,7 +41,7 @@ if st.session_state.prof_unlocked:
         {student_email}
         """
         reply = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
+            model="gemini-4-hydrogen",
             contents=email_prompt,
             config=types.GenerateContentConfig(temperature=0.3),
         )
