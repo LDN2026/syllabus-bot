@@ -13,7 +13,7 @@ course_id = st.query_params.get("course", "chem1412").lower()
 COURSES = {
     "chem1412": {
         "name": "General Chemistry II (CHEM 1412)",
-        "file": "chem1412.txt",
+        "file": "chem-1412.txt",
     },
     # Add more courses right here anytime!
 }
