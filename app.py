@@ -6,26 +6,30 @@ import streamlit as st
 
 st.set_page_config(page_title="Mr. Syllabi", layout="centered")
 
-# 1. Detect which course from the URL (defaults to chem1412 if none specified)
+# 1. Lock Student View to the course in the URL (defaults to chem1412)
 course_id = st.query_params.get("course", "chem1412").lower()
 
-# Map URL codes to nice display names and filenames
 COURSES = {
     "chem1412": {
         "name": "General Chemistry II (CHEM 1412)",
-        "file": "chem-1412.txt",},
-    "chem1311MW": {"name" : "General Chemistry I (CHEM 1311)", "file" : "chem-1311_MW.txt",}
+        "file": "chem1412.txt",
+    },
+    "chem1411": {
+        "name": "General Chemistry I (CHEM 1411)",
+        "file": "chem1411.txt",
+    },
     # Add more courses right here anytime!
 }
 
-current_course = COURSES.get(course_id, COURSES["chem1412"])
+locked_id = course_id if course_id in COURSES else "chem1412"
+current_course = COURSES[locked_id]
 course_name = current_course["name"]
 
 with open(current_course["file"], "r", encoding="utf-8") as f:
     syllabus_text = f.read()
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
-SECRET_PIN = st.secrets.get("PROF_PIN", "731228")
+SECRET_PIN = st.secrets.get("PROF_PIN", "1234")
 
 
 # 2. Shared memory storing a SEPARATE list of questions for EACH course
@@ -35,14 +39,14 @@ def get_all_logs():
 
 
 all_logs = get_all_logs()
-if course_id not in all_logs:
-    all_logs[course_id] = []
+if locked_id not in all_logs:
+    all_logs[locked_id] = []
 
 if "prof_unlocked" not in st.session_state:
     st.session_state.prof_unlocked = False
 
 # ==========================================
-# SECRET PROFESSOR DASHBOARD
+# DYNAMIC PROFESSOR DASHBOARD (CAN SWITCH COURSES)
 # ==========================================
 if st.session_state.prof_unlocked:
     col1, col2 = st.columns([3, 1])
@@ -53,23 +57,22 @@ if st.session_state.prof_unlocked:
             st.session_state.prof_unlocked = False
             st.rerun()
 
-    # Course switcher for Professor Mode
+    # Dynamic switcher: defaults to the course she unlocked from, but can switch to any class!
+    course_keys = list(COURSES.keys())
     selected_course = st.selectbox(
-        "Select Course:",
-        options=list(COURSES.keys()),
+        "Manage Course:",
+        options=course_keys,
         format_func=lambda x: COURSES[x]["name"],
-        index=(
-            list(COURSES.keys()).index(course_id) if course_id in COURSES else 0
-        ),
+        index=course_keys.index(locked_id),
     )
 
-    prof_course_name = COURSES[selected_course]["name"]
+    admin_course_name = COURSES[selected_course]["name"]
     with open(COURSES[selected_course]["file"], "r", encoding="utf-8") as f:
-        prof_syllabus_text = f.read()
+        admin_syllabus_text = f.read()
 
     if selected_course not in all_logs:
         all_logs[selected_course] = []
-    prof_log = all_logs[selected_course]
+    admin_log = all_logs[selected_course]
 
     prof_tab1, prof_tab2 = st.tabs(
         ["✉️ Email Drafter", "📊 Question Analytics"]
@@ -101,13 +104,13 @@ if st.session_state.prof_unlocked:
 
         if st.button("Draft Reply") and student_email:
             email_prompt = f"""
-            Draft a {tone} email reply from the professor for {prof_course_name} to this student email, strictly following the rules and dates in the syllabus below.
+            Draft a {tone} email reply from the professor for {admin_course_name} to this student email, strictly following the rules and dates in the syllabus below.
             
             SPECIAL REQUIREMENTS FROM PROFESSOR (Include these instructions in the reply if provided):
             {special_notes if special_notes else "None"}
             
             SYLLABUS:
-            {prof_syllabus_text}
+            {admin_syllabus_text}
             
             STUDENT EMAIL:
             {student_email}
@@ -120,19 +123,21 @@ if st.session_state.prof_unlocked:
             st.success("Copy-pasteable reply:")
             st.code(reply.text, language=None)
 
-    # --- MODULE 2: SEPARATE COURSE ANALYTICS ---
+    # --- MODULE 2: DYNAMIC COURSE ANALYTICS ---
     with prof_tab2:
-        st.metric(f"Total Questions ({selected_course.upper()})", len(prof_log))
+        st.metric(
+            f"Total Questions ({selected_course.upper()})", len(admin_log)
+        )
 
-        if len(prof_log) == 0:
-            st.info(f"No questions recorded yet for {prof_course_name}!")
+        if len(admin_log) == 0:
+            st.info(f"No questions recorded yet for {admin_course_name}!")
         else:
             if st.button("📈 Calculate Topic Percentages"):
                 questions_text = "\n".join(
-                    [f"- {q['question']}" for q in prof_log]
+                    [f"- {q['question']}" for q in admin_log]
                 )
                 analysis_prompt = f"""
-                Analyze this list of student questions from {prof_course_name}. 
+                Analyze this list of student questions from {admin_course_name}. 
                 Group them into clear categories (e.g., Exam Dates, Late Work, Grading, Lab Policies, Other) and calculate the exact percentage of total questions for each category.
                 Format as a clean, easy-to-read bulleted list with percentages and counts, plus 1-2 sentences summarizing what students are most confused about.
 
@@ -147,10 +152,9 @@ if st.session_state.prof_unlocked:
                 st.markdown(stats.text)
 
             st.write(f"**Recent Questions ({selected_course.upper()}):**")
-            df = pd.DataFrame(prof_log)
+            df = pd.DataFrame(admin_log)
             st.dataframe(df, use_container_width=True)
 
-            # Side-by-side Download CSV and Delete History buttons
             btn_col1, btn_col2 = st.columns([1, 1])
             with btn_col1:
                 csv = df.to_csv(index=False).encode("utf-8")
@@ -166,7 +170,7 @@ if st.session_state.prof_unlocked:
                     st.rerun()
 
 # ==========================================
-# NORMAL STUDENT MODE
+# LOCKED STUDENT MODE
 # ==========================================
 else:
     student_rules = f"""
@@ -183,8 +187,8 @@ else:
     {syllabus_text}
     """
 
-    st.subheader(f"🧪 Mr. Syllabi ({course_id.upper()})")
-    chat_key = f"messages_{course_id}"
+    st.subheader(f"🧪 Mr. Syllabi ({locked_id.upper()})")
+    chat_key = f"messages_{locked_id}"
     chat_box = st.container(height=400, border=True)
 
     if chat_key not in st.session_state:
@@ -206,7 +210,7 @@ else:
             st.session_state.prof_unlocked = True
             st.rerun()
         else:
-            all_logs[course_id].append({
+            all_logs[locked_id].append({
                 "time": datetime.now().strftime("%Y-%m-%d %H:%M"),
                 "question": prompt,
             })
