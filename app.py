@@ -16,7 +16,7 @@ if "prof_unlocked" not in st.session_state:
 
 # --- SECRET PROFESSOR MODE ---
 if st.session_state.prof_unlocked:
-    col1, col2 = st.columns()
+    col1, col2 = st.columns([3, 1])
     with col1:
         st.subheader("✉️ Professor Email Drafter")
     with col2:
