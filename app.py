@@ -12,19 +12,19 @@ course_id = st.query_params.get("course", "chem1412").lower()
 COURSES = {
     "chem1111": {
         "name": "General Chemistry I Lab (CHEM 1111)",
-        "file": "chem1111.txt",
+        "file": "chem-1111.txt",
     },
     "chem1311_f": {
         "name": "General Chemistry I - Friday (CHEM 1311_F)",
-        "file": "chem1311_f.txt",
+        "file": "chem-1311_F.txt",
     },
     "chem1311_mw": {
         "name": "General Chemistry I - Mon/Wed (CHEM 1311_MW)",
-        "file": "chem1311_mw.txt",
+        "file": "chem-1311_MW.txt",
     },
     "chem1412": {
         "name": "General Chemistry II (CHEM 1412)",
-        "file": "chem1412.txt",
+        "file": "chem-1412.txt",
     },
 }
 
