@@ -12,12 +12,8 @@ course_id = st.query_params.get("course", "chem1412").lower()
 # Map URL codes to nice display names and filenames
 COURSES = {
     "chem1412": {
-        "name": "General Chemistry II (CHEM 1111)",
-        "file": "chem1111.txt",
-    },
-    "chem1411": {
-        "name": "General Chemistry I (CHEM 1411)",
-        "file": "chem1411.txt",
+        "name": "General Chemistry II (CHEM 1412)",
+        "file": "chem1412.txt",
     },
     # Add more courses right here anytime!
 }
