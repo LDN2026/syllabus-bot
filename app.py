@@ -6,22 +6,42 @@ import streamlit as st
 
 st.set_page_config(page_title="Mr. Syllabi", layout="centered")
 
-with open("syllabus-1412.txt", "r", encoding="utf-8") as f:
+# 1. Detect which course from the URL (defaults to chem1412 if none specified)
+course_id = st.query_params.get("course", "chem1412").lower()
+
+# Map URL codes to nice display names and filenames
+COURSES = {
+    "chem1412": {
+        "name": "General Chemistry II (CHEM 1111)",
+        "file": "chem1111.txt",
+    },
+    "chem1411": {
+        "name": "General Chemistry I (CHEM 1411)",
+        "file": "chem1411.txt",
+    },
+    # Add more courses right here anytime!
+}
+
+current_course = COURSES.get(course_id, COURSES["chem1412"])
+course_name = current_course["name"]
+
+with open(current_course["file"], "r", encoding="utf-8") as f:
     syllabus_text = f.read()
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 SECRET_PIN = st.secrets.get("PROF_PIN", "731228")
 
 
-# Shared memory across ALL student sessions (persists until app restarts)
+# 2. Shared memory storing a SEPARATE list of questions for EACH course
 @st.cache_resource
-def get_question_log():
-    return []
+def get_all_logs():
+    return {}
 
 
-question_log = get_question_log()
+all_logs = get_all_logs()
+if course_id not in all_logs:
+    all_logs[course_id] = []
 
-# Track whether Professor Mode is unlocked
 if "prof_unlocked" not in st.session_state:
     st.session_state.prof_unlocked = False
 
@@ -37,7 +57,24 @@ if st.session_state.prof_unlocked:
             st.session_state.prof_unlocked = False
             st.rerun()
 
-    # Separate modules inside Professor Mode
+    # Course switcher for Professor Mode
+    selected_course = st.selectbox(
+        "Select Course:",
+        options=list(COURSES.keys()),
+        format_func=lambda x: COURSES[x]["name"],
+        index=(
+            list(COURSES.keys()).index(course_id) if course_id in COURSES else 0
+        ),
+    )
+
+    prof_course_name = COURSES[selected_course]["name"]
+    with open(COURSES[selected_course]["file"], "r", encoding="utf-8") as f:
+        prof_syllabus_text = f.read()
+
+    if selected_course not in all_logs:
+        all_logs[selected_course] = []
+    prof_log = all_logs[selected_course]
+
     prof_tab1, prof_tab2 = st.tabs(
         ["✉️ Email Drafter", "📊 Question Analytics"]
     )
@@ -68,13 +105,13 @@ if st.session_state.prof_unlocked:
 
         if st.button("Draft Reply") and student_email:
             email_prompt = f"""
-            Draft a {tone} email reply from the professor to this student email, strictly following the rules and dates in the syllabus below.
+            Draft a {tone} email reply from the professor for {prof_course_name} to this student email, strictly following the rules and dates in the syllabus below.
             
             SPECIAL REQUIREMENTS FROM PROFESSOR (Include these instructions in the reply if provided):
             {special_notes if special_notes else "None"}
             
             SYLLABUS:
-            {syllabus_text}
+            {prof_syllabus_text}
             
             STUDENT EMAIL:
             {student_email}
@@ -87,22 +124,19 @@ if st.session_state.prof_unlocked:
             st.success("Copy-pasteable reply:")
             st.code(reply.text, language=None)
 
-    # --- MODULE 2: STUDENT QUESTION ANALYTICS ---
+    # --- MODULE 2: SEPARATE COURSE ANALYTICS ---
     with prof_tab2:
-        st.metric("Total Questions Asked by Students", len(question_log))
+        st.metric(f"Total Questions ({selected_course.upper()})", len(prof_log))
 
-        if len(question_log) == 0:
-            st.info(
-                "No student questions recorded yet! Ask a few questions in"
-                " student mode to test it out."
-            )
+        if len(prof_log) == 0:
+            st.info(f"No questions recorded yet for {prof_course_name}!")
         else:
             if st.button("📈 Calculate Topic Percentages"):
                 questions_text = "\n".join(
-                    [f"- {q['question']}" for q in question_log]
+                    [f"- {q['question']}" for q in prof_log]
                 )
                 analysis_prompt = f"""
-                Analyze this list of student questions from a college chemistry class. 
+                Analyze this list of student questions from {prof_course_name}. 
                 Group them into clear categories (e.g., Exam Dates, Late Work, Grading, Lab Policies, Other) and calculate the exact percentage of total questions for each category.
                 Format as a clean, easy-to-read bulleted list with percentages and counts, plus 1-2 sentences summarizing what students are most confused about.
 
@@ -116,24 +150,31 @@ if st.session_state.prof_unlocked:
                 )
                 st.markdown(stats.text)
 
-            st.write("**Recent Student Questions:**")
-            df = pd.DataFrame(question_log)
+            st.write(f"**Recent Questions ({selected_course.upper()}):**")
+            df = pd.DataFrame(prof_log)
             st.dataframe(df, use_container_width=True)
 
-            csv = df.to_csv(index=False).encode("utf-8")
-            st.download_button(
-                "⬇️ Download Questions (CSV)",
-                data=csv,
-                file_name="student_questions.csv",
-                mime="text/csv",
-            )
+            # Side-by-side Download CSV and Delete History buttons
+            btn_col1, btn_col2 = st.columns([1, 1])
+            with btn_col1:
+                csv = df.to_csv(index=False).encode("utf-8")
+                st.download_button(
+                    f"⬇️ Download {selected_course.upper()} CSV",
+                    data=csv,
+                    file_name=f"{selected_course}_questions.csv",
+                    mime="text/csv",
+                )
+            with btn_col2:
+                if st.button(f"🗑️ Clear {selected_course.upper()} History"):
+                    all_logs[selected_course].clear()
+                    st.rerun()
 
 # ==========================================
 # NORMAL STUDENT MODE
 # ==========================================
 else:
     student_rules = f"""
-    You are Mr. Syllabi, a helpful, polite teaching assistant for General Chemistry II (CHEM 1412).
+    You are Mr. Syllabi, a helpful, polite teaching assistant for {course_name}.
     STRICT RULES:
     1. Answer student questions using ONLY the syllabus provided below.
     2. NEVER solve chemistry homework problems, math equations, lab reports, or quiz questions. If asked, politely decline and direct them to the syllabus.
@@ -146,20 +187,21 @@ else:
     {syllabus_text}
     """
 
-    st.subheader("🧪 Mr. Syllabi")
+    st.subheader(f"🧪 Mr. Syllabi ({course_id.upper()})")
+    chat_key = f"messages_{course_id}"
     chat_box = st.container(height=400, border=True)
 
-    if "messages" not in st.session_state:
-        st.session_state.messages = [{
+    if chat_key not in st.session_state:
+        st.session_state[chat_key] = [{
             "role": "assistant",
             "content": (
-                "Hi! I'm Mr. Syllabi. Ask me anything about CHEM 1412 exam"
-                " dates, late work, or class policies!"
+                f"Hi! I'm Mr. Syllabi. Ask me anything about {course_name}"
+                " exam dates, late work, or class policies!"
             ),
         }]
 
     with chat_box:
-        for msg in st.session_state.messages:
+        for msg in st.session_state[chat_key]:
             with st.chat_message(msg["role"]):
                 st.markdown(msg["content"])
 
@@ -168,13 +210,12 @@ else:
             st.session_state.prof_unlocked = True
             st.rerun()
         else:
-            # Quietly log the student's question for Professor Analytics
-            question_log.append({
+            all_logs[course_id].append({
                 "time": datetime.now().strftime("%Y-%m-%d %H:%M"),
                 "question": prompt,
             })
 
-            st.session_state.messages.append(
+            st.session_state[chat_key].append(
                 {"role": "user", "content": prompt}
             )
             with chat_box:
@@ -191,6 +232,6 @@ else:
                         ),
                     )
                     st.markdown(response.text)
-                    st.session_state.messages.append(
+                    st.session_state[chat_key].append(
                         {"role": "assistant", "content": response.text}
                     )
