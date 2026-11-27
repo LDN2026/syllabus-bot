@@ -8,15 +8,15 @@ with open("syllabus.txt", "r", encoding="utf-8") as f:
     syllabus_text = f.read()
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
-SECRET_PIN = st.secrets.get("PROF_PIN", "731228")
+SECRET_PIN = st.secrets.get("PROF_PIN", "1234")
 
 # Track whether Professor Mode is unlocked
 if "prof_unlocked" not in st.session_state:
     st.session_state.prof_unlocked = False
 
-# --- SECRET PROFESSOR MODE (Only appears after typing PIN in chat!) ---
+# --- SECRET PROFESSOR MODE ---
 if st.session_state.prof_unlocked:
-    col1, col2 = st.columns([3, 1])
+    col1, col2 = st.columns()
     with col1:
         st.subheader("✉️ Professor Email Drafter")
     with col2:
@@ -24,15 +24,28 @@ if st.session_state.prof_unlocked:
             st.session_state.prof_unlocked = False
             st.rerun()
 
-    student_email = st.text_area("Paste the student's email here:", height=150)
+    student_email = st.text_area("Paste the student's email here:", height=140)
+
+    # NEW: Special requirements box!
+    special_notes = st.text_input(
+        "Special requirements / notes (optional):",
+        placeholder=(
+            "e.g., Give them a 1-day extension, or tell them to see me after"
+            " class"
+        ),
+    )
+
     tone = st.selectbox(
         "Reply tone:",
-        ["Warm & helpful", "Polite but firm (cite syllabus policy)", "Concise and respectful", "Friendly"],
+        ["Warm & helpful", "Polite but firm (cite syllabus policy)"],
     )
 
     if st.button("Draft Reply") and student_email:
         email_prompt = f"""
         Draft a {tone} email reply from the professor to this student email, strictly following the rules and dates in the syllabus below.
+        
+        SPECIAL REQUIREMENTS FROM PROFESSOR (Include these instructions in the reply if provided):
+        {special_notes if special_notes else "None"}
         
         SYLLABUS:
         {syllabus_text}
@@ -41,14 +54,14 @@ if st.session_state.prof_unlocked:
         {student_email}
         """
         reply = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
+            model="gemini-3.8-flash",
             contents=email_prompt,
             config=types.GenerateContentConfig(temperature=0.3),
         )
         st.success("Copy-pasteable reply:")
         st.code(reply.text, language=None)
 
-# --- NORMAL STUDENT MODE (100% normal view for everyone else) ---
+# --- NORMAL STUDENT MODE ---
 else:
     student_rules = f"""
     You are Mr. Syllabi, a helpful, polite teaching assistant for General Chemistry II (CHEM 1412).
@@ -81,7 +94,6 @@ else:
                 st.markdown(msg["content"])
 
     if prompt := st.chat_input("Ask Mr. Syllabi a question..."):
-        # Check if the user typed the secret PIN!
         if prompt.strip() == SECRET_PIN:
             st.session_state.prof_unlocked = True
             st.rerun()
