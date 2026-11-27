@@ -37,7 +37,7 @@ with open(current_course["file"], "r", encoding="utf-8") as f:
     syllabus_text = f.read()
 
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
-SECRET_PIN = st.secrets.get("PROF_PIN", "1234")
+SECRET_PIN = st.secrets.get("PROF_PIN", "731228")
 
 
 # 2. Shared memory storing a SEPARATE list of questions for EACH course
