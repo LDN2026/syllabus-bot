@@ -2,16 +2,13 @@ from google import genai
 from google.genai import types
 import streamlit as st
 
-st.title("📚 Course Syllabus Helper Bot")
-st.caption(
-    "Ask me anything about exam dates, late work, or grading policies!"
-)
+# Make the app use the full wide screen so the side-by-side panels fit nicely
+st.set_page_config(page_title="Course Syllabus & Helper", layout="wide")
 
-# 1. Load the syllabus
+# Load the syllabus
 with open("syllabus.txt", "r", encoding="utf-8") as f:
     syllabus_text = f.read()
 
-# 2. Connect to Gemini using Streamlit's hidden Secrets
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
 bot_rules = f"""
@@ -24,30 +21,53 @@ SYLLABUS:
 {syllabus_text}
 """
 
-# 3. Keep track of chat messages on screen
-if "messages" not in st.session_state:
-    st.session_state.messages = []
+# Create two side-by-side panels: Left (Syllabus = 2 parts), Right (Chat = 1 part)
+left_col, right_col = st.columns([2, 1], gap="large")
 
-for msg in st.session_state.messages:
-    with st.chat_message(msg["role"]):
-        st.markdown(msg["content"])
+# --- LEFT PANEL: THE SYLLABUS ---
+with left_col:
+    st.subheader("📄 Course Syllabus")
+    # Put the syllabus in a neat scrollable box so it doesn't stretch the page forever
+    with st.container(height=600, border=True):
+        st.markdown(syllabus_text)
 
-# 4. Handle new student questions
-if prompt := st.chat_input("Ask a question about the syllabus..."):
-    st.session_state.messages.append({"role": "user", "content": prompt})
-    with st.chat_message("user"):
-        st.markdown(prompt)
+# --- RIGHT PANEL: THE AI CHATBOT ---
+with right_col:
+    st.subheader("💬 Ask the Syllabus Bot")
+    chat_box = st.container(height=530, border=True)
 
-    with st.chat_message("assistant"):
-        response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                system_instruction=bot_rules,
-                temperature=0.2,
+    if "messages" not in st.session_state:
+        st.session_state.messages = [{
+            "role": "assistant",
+            "content": (
+                "Hi! Ask me anything about exam dates, late work, or class"
+                " policies."
             ),
-        )
-        st.markdown(response.text)
-        st.session_state.messages.append(
-            {"role": "assistant", "content": response.text}
-        )
+        }]
+
+    # Display chat history inside the scrollable right panel
+    with chat_box:
+        for msg in st.session_state.messages:
+            with st.chat_message(msg["role"]):
+                st.markdown(msg["content"])
+
+    # Chat input pinned right below the right panel
+    if prompt := st.chat_input("Ask a question..."):
+        st.session_state.messages.append({"role": "user", "content": prompt})
+        with chat_box:
+            with st.chat_message("user"):
+                st.markdown(prompt)
+
+            with st.chat_message("assistant"):
+                response = client.models.generate_content(
+                    model="gemini-3.5-flash-lite",
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        system_instruction=bot_rules,
+                        temperature=0.2,
+                    ),
+                )
+                st.markdown(response.text)
+                st.session_state.messages.append(
+                    {"role": "assistant", "content": response.text}
+                )
