@@ -12,7 +12,7 @@ course_id = st.query_params.get("course", "chem1412").lower()
 DEFAULT_STARTERS = [
     "When is the first homework due?",
     "What is the late work policy?",
-    "When are the exams?",,
+    "When are the exams?",
 ]
 
 
