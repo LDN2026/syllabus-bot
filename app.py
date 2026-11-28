@@ -1,3 +1,4 @@
+import json
 from datetime import datetime
 from google import genai
 from google.genai import types
@@ -12,7 +13,6 @@ course_id = st.query_params.get("course", "chem1412").lower()
 DEFAULT_STARTERS = [
     "When is the first homework due?",
     "What is the late work policy?",
-    "When are the exams?",
 ]
 
 
@@ -220,27 +220,49 @@ else:
             "starters", DEFAULT_STARTERS
         )
 
+    # Make the suggestion buttons small (scoped to the suggestion container only)
+    st.markdown(
+        """
+        <style>
+        .st-key-sugg_box button {
+            min-height: 0;
+            padding: 0.15rem 0.6rem;
+        }
+        .st-key-sugg_box button p {
+            font-size: 0.78rem;
+            line-height: 1.25;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
     def queue_question(q):
         # Runs BEFORE the rerun when a suggestion button is clicked
         st.session_state.pending_q = q
 
-    def suggest_followups(question, answer):
-        """Ask the AI to predict 3 likely next questions."""
+    def suggest_followups(history, answer):
+        """Ask the AI to predict 2 likely next questions from the student's question history."""
+        history_text = "\n".join(f"- {q}" for q in history[-5:])
         followup_prompt = f"""
-        A student asked a course assistant a question and got an answer.
-        Predict the 3 most likely follow-up questions this student will ask next.
+        A student is chatting with a course assistant. Here are the questions
+        they have asked so far (oldest to newest):
+        {history_text}
+
+        The assistant's answer to the newest question was:
+        {answer}
+
+        Predict the 2 most likely follow-up questions this student will ask next,
+        based on the direction of their question history.
         Rules:
         - Each must be answerable using ONLY the syllabus below.
         - Each must be self-contained (make sense without the previous chat).
         - Each must be under 12 words.
-        - Do not repeat the question that was just asked.
-        Return a JSON array of exactly 3 strings.
+        - Do not repeat or rephrase any question the student already asked.
+        Return a JSON array of exactly 2 strings.
 
         SYLLABUS:
         {syllabus_text}
-
-        STUDENT QUESTION: {question}
-        ASSISTANT ANSWER: {answer}
         """
         try:
             r = client.models.generate_content(
@@ -252,7 +274,11 @@ else:
                     response_schema=list[str],
                 ),
             )
-            return json.loads(r.text)[:3]
+            asked = {q.strip().lower() for q in history}
+            suggestions = [
+                s for s in json.loads(r.text) if s.strip().lower() not in asked
+            ]
+            return suggestions[:2]
         except Exception:
             return []  # fail quietly; buttons just won't update
 
@@ -275,7 +301,13 @@ else:
             st.session_state[chat_key].append(
                 {"role": "assistant", "content": response.text}
             )
-            followups = suggest_followups(prompt, response.text)
+            # All of this student's questions so far (newest last)
+            history = [
+                m["content"]
+                for m in st.session_state[chat_key]
+                if m["role"] == "user"
+            ]
+            followups = suggest_followups(history, response.text)
             if followups:
                 st.session_state[sugg_key] = followups
 
@@ -283,7 +315,7 @@ else:
 
     # Reserve layout positions first, fill them after processing
     chat_box = st.container(height=400, border=True)
-    sugg_box = st.container()
+    sugg_box = st.container(key="sugg_box")
     typed = st.chat_input("Ask Mr. Syllabi a question...")
 
     if typed and typed.strip() == SECRET_PIN:
@@ -302,12 +334,13 @@ else:
 
     with sugg_box:
         st.caption("💡 Suggested questions:")
-        for i, q in enumerate(st.session_state[sugg_key]):
-            st.button(
-                q,
-                key=f"sugg_{locked_id}_{i}_{q}",
-                on_click=queue_question,
-                args=(q,),
-                use_container_width=True,
-            )
-
+        sugg_cols = st.columns(2)
+        for i, q in enumerate(st.session_state[sugg_key][:2]):
+            with sugg_cols[i]:
+                st.button(
+                    q,
+                    key=f"sugg_{locked_id}_{i}_{q}",
+                    on_click=queue_question,
+                    args=(q,),
+                    use_container_width=True,
+                )
