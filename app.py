@@ -9,6 +9,13 @@ st.set_page_config(page_title="Mr. Syllabi", layout="centered")
 # 1. Lock Student View to the course in the URL (defaults to chem1412)
 course_id = st.query_params.get("course", "chem1412").lower()
 
+DEFAULT_STARTERS = [
+    "When is the first homework due?",
+    "What is the late work policy?",
+    "When are the exams?",,
+]
+
+
 COURSES = {
     "chem1111": {
         "name": "General Chemistry I Lab (CHEM 1111)",
@@ -197,9 +204,8 @@ else:
     {syllabus_text}
     """
 
-    st.subheader(f"🧪 Mr. Syllabi ({locked_id.upper()})")
     chat_key = f"messages_{locked_id}"
-    chat_box = st.container(height=400, border=True)
+    sugg_key = f"suggestions_{locked_id}"
 
     if chat_key not in st.session_state:
         st.session_state[chat_key] = [{
@@ -209,40 +215,99 @@ else:
                 " exam dates, late work, or class policies!"
             ),
         }]
+    if sugg_key not in st.session_state:
+        st.session_state[sugg_key] = current_course.get(
+            "starters", DEFAULT_STARTERS
+        )
+
+    def queue_question(q):
+        # Runs BEFORE the rerun when a suggestion button is clicked
+        st.session_state.pending_q = q
+
+    def suggest_followups(question, answer):
+        """Ask the AI to predict 3 likely next questions."""
+        followup_prompt = f"""
+        A student asked a course assistant a question and got an answer.
+        Predict the 3 most likely follow-up questions this student will ask next.
+        Rules:
+        - Each must be answerable using ONLY the syllabus below.
+        - Each must be self-contained (make sense without the previous chat).
+        - Each must be under 12 words.
+        - Do not repeat the question that was just asked.
+        Return a JSON array of exactly 3 strings.
+
+        SYLLABUS:
+        {syllabus_text}
+
+        STUDENT QUESTION: {question}
+        ASSISTANT ANSWER: {answer}
+        """
+        try:
+            r = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=followup_prompt,
+                config=types.GenerateContentConfig(
+                    temperature=0.5,
+                    response_mime_type="application/json",
+                    response_schema=list[str],
+                ),
+            )
+            return json.loads(r.text)[:3]
+        except Exception:
+            return []  # fail quietly; buttons just won't update
+
+    def answer_question(prompt):
+        all_logs[locked_id].append({
+            "time": datetime.now().strftime("%Y-%m-%d %H:%M"),
+            "question": prompt,
+        })
+        st.session_state[chat_key].append({"role": "user", "content": prompt})
+
+        with st.spinner("Mr. Syllabi is thinking..."):
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    system_instruction=student_rules,
+                    temperature=0.1,
+                ),
+            )
+            st.session_state[chat_key].append(
+                {"role": "assistant", "content": response.text}
+            )
+            followups = suggest_followups(prompt, response.text)
+            if followups:
+                st.session_state[sugg_key] = followups
+
+    st.subheader(f"🧪 Mr. Syllabi ({locked_id.upper()})")
+
+    # Reserve layout positions first, fill them after processing
+    chat_box = st.container(height=400, border=True)
+    sugg_box = st.container()
+    typed = st.chat_input("Ask Mr. Syllabi a question...")
+
+    if typed and typed.strip() == SECRET_PIN:
+        st.session_state.prof_unlocked = True
+        st.rerun()
+
+    # A button click takes priority; otherwise use what was typed
+    prompt = st.session_state.pop("pending_q", None) or typed
+    if prompt:
+        answer_question(prompt)
 
     with chat_box:
         for msg in st.session_state[chat_key]:
             with st.chat_message(msg["role"]):
                 st.markdown(msg["content"])
 
-    if prompt := st.chat_input("Ask Mr. Syllabi a question..."):
-        if prompt.strip() == SECRET_PIN:
-            st.session_state.prof_unlocked = True
-            st.rerun()
-        else:
-            all_logs[locked_id].append({
-                "time": datetime.now().strftime("%Y-%m-%d %H:%M"),
-                "question": prompt,
-            })
-
-            st.session_state[chat_key].append(
-                {"role": "user", "content": prompt}
+    with sugg_box:
+        st.caption("💡 Suggested questions:")
+        for i, q in enumerate(st.session_state[sugg_key]):
+            st.button(
+                q,
+                key=f"sugg_{locked_id}_{i}_{q}",
+                on_click=queue_question,
+                args=(q,),
+                use_container_width=True,
             )
-            with chat_box:
-                with st.chat_message("user"):
-                    st.markdown(prompt)
 
-                with st.chat_message("assistant"):
-                    with st.spinner("Mr. Syllabi is thinking..."):
-                        response = client.models.generate_content(
-                            model="gemini-3.5-flash-lite",
-                            contents=prompt,
-                            config=types.GenerateContentConfig(
-                                system_instruction=student_rules,
-                                temperature=0.1,
-                            ),
-                        )
-                    st.markdown(response.text)
-                    st.session_state[chat_key].append(
-                        {"role": "assistant", "content": response.text}
-                    )
