@@ -341,8 +341,8 @@ else:
 
     with sugg_box:
         st.caption("💡 Suggested questions:")
-        sugg_cols = st.columns(2)
-        for i, q in enumerate(st.session_state[sugg_key][:2]):
+        sugg_cols = st.columns(3)
+        for i, q in enumerate(st.session_state[sugg_key][:3]):
             with sugg_cols[i]:
                 st.button(
                     q,
