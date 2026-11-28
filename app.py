@@ -227,10 +227,16 @@ else:
         .st-key-sugg_box button {
             min-height: 0;
             padding: 0.15rem 0.6rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
         }
         .st-key-sugg_box button p {
             font-size: 0.78rem;
             line-height: 1.25;
+            text-align: center;
+            width: 100%;
         }
         </style>
         """,
