@@ -16,6 +16,11 @@ DEFAULT_STARTERS = [
     "What if I miss an exam?",
 ]
 
+CHEM_1111_STARTERS = [
+    "When is the first lab experiment?",
+    "What if I miss a lab?",
+    "What is the late work policy?"
+]
 
 COURSES = {
     "chem1111": {
@@ -217,9 +222,11 @@ else:
             ),
         }]
     if sugg_key not in st.session_state:
-        st.session_state[sugg_key] = current_course.get(
-            "starters", DEFAULT_STARTERS
-        )
+        if {course_name} == "General Chemistry I Lab (CHEM 1111)":
+            st.session_state[sugg_key] = current_course.get("starters", CHEM_1111_STARTERS)
+        else:
+            st.session_state[sugg_key] = current_course.get("starters", DEFAULT_STARTERS)
+
 
     # Make the suggestion buttons small (scoped to the suggestion container only)
     st.markdown(
