@@ -1,0 +1,25 @@
+Open HTML file editor in Homepage
+Paste the following at the VERY TOP:
+
+<div style="display: flex; flex-wrap: nowrap; gap: 20px; align-items: flex-end;">
+  <!-- LEFT COLUMN: Existing Welcome Page -->
+  <div style="flex: 1 1 auto; min-width: 250px;">
+
+Paste the following at the VERY BOTTOM:
+
+
+  </div>
+
+  <!-- RIGHT COLUMN: Mr. Syllabi (CHEM 1412) -->
+  <div style="flex: 0 0 auto; text-align: right;">
+    <details>
+      <summary style="display: inline-block; background-color: #008080; color: white; padding: 12px 20px; border-radius: 25px; cursor: pointer; font-weight: bold; list-style: none; box-shadow: 0 3px 10px rgba(0,0,0,0.2);">
+        🧪 Ask Mr. Syllabi
+      </summary>
+      <div style="width: 340px; margin-top: 10px; background: white; box-shadow: 0 6px 20px rgba(0,0,0,0.22); border-radius: 12px; overflow: hidden; border: 1px solid #ddd; text-align: left;">
+        <iframe src="https://syllabus-bot-chem1111.streamlit.app/?embed=true&amp;course=chem1412" width="100%" height="520" style="border: none; display: block;"></iframe>
+      </div>
+    </details>
+  </div>
+</div>
+
