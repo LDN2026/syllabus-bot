@@ -1,1 +1,781 @@
+Keyword search
+Search
+General Chem Lab I-10571
+Top
+Course Meetings
+Welcome and Instructor Information
+Course Overview
+Core Curriculum Objectives (CCOs)
+Student Learning Outcomes and Objectives
+Departmental Practices and Procedures
+Instructional Materials and Resources
+Course Requirements
+Instructor's Practices and Procedures
+HCC Policies and Information
+Course Calendar
+Additional Information
+Houston City College logo
+Instructional Services · Life and Natural Sciences · Chemistry
 
+General Chem Lab I-10571CHEM-1111
+RT 2027 Section 555 1 Credits 01/11/2027 to 05/09/2027 Modified 11/29/2026
+Our Vision
+Houston City College will deliver relevant, high-quality education and training, ensuring success for all students, our community, economy and beyond. About HCC
+ Course Meetings
+Instructional Modalities
+In person
+
+Meeting Days
+Fridays
+
+Meeting Times
+8 a.m.- 11:50 a.m.
+
+Meeting Location
+Central Campus WWH 414
+
+ Welcome and Instructor Information
+Instructor: Dr. Dongning Sarah Lu
+Email: dongning.lu@hccs.edu
+Office: Central Campus, LHSB 313
+Phone: 713-718-2536
+What's Exciting About This Course
+Chemistry is known as the “central science.” I hope you will learn what this means and how chemistry impacts our daily lives and the world around us. In time, you will gain an appreciation for how chemistry overlaps with other sciences and share my passion for this subject. 
+
+My Personal Welcome
+Welcome to General Chemistry Lab I —I’m delighted that you have chosen this course. One of my passions is to know as much as I can about General Chemistry, and I can hardly wait to pass that on. I will present the information in the most exciting way I know, so that you can grasp the concepts and apply them now and hopefully throughout your life. As you read and wrestle with new ideas and facts that may challenge you, I am available to support you. The fastest way to reach me is by my HCC email. The best way to really discuss issues is in person and I’m available before/after the classes to tackle any questions you might have. My goal is for you to walk out of the course with a better understanding of chemistry. So please visit me or contact me whenever you have a question. In this course you will earn about General principles, problems, fundamental laws, and theories. Course content provides a foundation for work in advanced chemistry and related sciences.
+
+Preferred Method of Contact
+You may reach me via HCC email, Eagle Online Canvas email, or phone. Please allow sufficient time for a response. I try to reply between 24-48 hours. Please do not wait until the last minute to make an important or urgent request.
+
+Office Hours
+Fridays, 1:50–2:50 p.m.
+Central Campus, WWH 313
+ Course Overview
+Basic laboratory experiments supporting theoretical principles presented in CHEM 1311; introduction of the scientific method, experimental design, data collection and analysis, and preparation of laboratory reports.
+
+
+
+This course is intended for students majoring in one of the physical sciences or life sciences, engineering, or for students who are pursuing pre-professional programs in medicine, dentistry, pharmacy, veterinary medicine, or other health programs. The course is also beneficial to students who are preparing themselves for higher level science courses in their respective curricula.
+
+Requisites
+This course requires college-level reading and writing skills. Research indicates that you are most likely to succeed if you have already taken and passed Reading 0342, Math 0312 and Writing 0310 / 0349  or Math 0312 with INRW 0420. For this course, additional prerequisites are completion of one year of high school chemistry or CHEM 1305 (Introduction to Chemistry) and MATH 1314 (College Algebra).  Other minimum requirements for enrollment in CHEM 1311 include placement in college-level reading (or take INRW 0420). 
+
+Must have passed CHEM 1311 with a grade of D or above, or co-enroll in CHEM 1311 as a co-requisite. Students who are co-enrolled in the lecture and drop the 1311 course, will need to drop the 1111 lab as well since they are co-requisites. 
+
+If you have enrolled in this course having satisfied these prerequisites, you have a higher chance of success than students who have not done so. Please carefully read and consider the repeater policy in the HCCS Student Handbook.
+
+Chemistry Department Website
+Chemistry Department Website
+
+ Core Curriculum Objectives (CCOs)
+The HCCS Chemistry Discipline Committee has specified that the course address the following core objectives:
+
+Reading/ Writing: Students will engage in reading and writing activities through the laboratory exercises by reading labs prior to class, completing pre-lab activities, and writing results in lab reports, providing an understanding of chemical concepts observed in the lab.
+Speaking/Listening: Students will learn to communicate significant lab findings with their peers as well as the instructor by asking (speaking) and answering (listening) questions throughout the experiment. 
+Critical Thinking: Students will demonstrate a deeper understanding of chemical concepts by completing labs, collecting data and analyzing results, and drawing conclusions. Connections to broader chemical topics may also be made. 
+Computer/Information Literacy: Students will engage in utilization of computer and written references as resources as they prepare for and complete lab reports. 
+ Student Learning Outcomes and Objectives
+Program Student Learning Outcomes (PSLOs)
+Can be found at the Chemistry Department Website
+
+Course Student Learning Outcomes (CSLOs)
+Upon completion of CHEM 1111, the student will be able to:
+
+Use basic apparatus and apply experimental methodologies used in the chemistry laboratory.
+Demonstrate safe and proper handling of laboratory equipment and chemicals.
+Conduct basic laboratory experiments with proper laboratory techniques.
+Make careful and accurate experimental observations.
+Relate physical observations and measurements to theoretical principles.
+Interpret laboratory results and experimental data, and reach logical conclusions.
+Record experimental work completely and accurately in laboratory notebooks and communicate experimental results clearly in written reports.
+Design fundamental experiments involving principles of chemistry.
+Identify appropriate sources of information for conducting laboratory experiments involving principles of chemistry.
+ Departmental Practices and Procedures
+Chemistry Laboratory Participation Expectations
+
+
+
+Respectful Communication and Professor Authority 
+
+The professor is responsible for managing the classroom and laboratory, maintaining a safe learning environment, and enforcing course and laboratory rules. Students are expected to communicate respectfully with their professor and classmates at all times, including when a professor is explaining or enforcing a rule. Faculty are also responsible for assessment and grade assignment; therefore, they are able to enforce their classroom policies as it pertains to assignment completion and requirements as well as establishing deadlines.
+
+
+
+Professors have the discretion to implement and enforce their specific classroom and laboratory expectations, consistent with college policies and applicable safety requirements. Students are responsible for reading their syllabus, understanding their professor’s rules, asking questions respectfully when clarification is needed, and complying with the stated expectations.
+
+
+
+1. Attendance and Punctuality
+
+Students are expected to arrive on time and remain for the entire laboratory session, including the pre-lab lecture and all safety instructions. Students must sign in on the attendance sheet upon arrival at every lab session.
+
+
+
+Students must be present and actively participate in the required hands-on activities throughout the session in order to receive credit for the lab. Arriving late, leaving early, being away from the lab for an extended period, or failing to participate in required activities may result in a zero for that lab, consistent with the professor’s stated policies. Students who are not in compliance with attendance policies or are absent from lab may not submit any portion of the lab (pre-lab, report, or post-lab) for credit. 
+
+
+
+2. Pre-Lab Preparation and Participation
+
+Students are expected to arrive prepared and participate in the pre-lab lecture, including all safety instructions. Professors may use pre-lab quizzes or other assessments to ensure students understand the experiment and its safety requirements before beginning their work.
+
+Students must complete all required hands-on activities and work cooperatively with their lab partners.
+
+
+
+3. Laboratory Attire and Personal Protective Equipment (PPE)
+
+For their safety, students must wear the required PPE, including safety goggles and a lab coat, and dress appropriately for working in a chemistry laboratory. Appropriate laboratory attire includes leg coverage( Pants, dresses, or skirts must cover the entire legs. No holes in clothing), footwear (Shoes must fully enclose the feet. Flip-flops, sandals, open-toed or backless shoes, and shoes with visible openings are not permitted), shirts (Shirts must cover the shoulders and extend at least to the mid-biceps), long hair must be fully tied back. Minors may not be present in the laboratory, hallways, or campus unsupervised for their own safety. 
+
+Students who do not meet the laboratory attire or PPE requirements may not be permitted to participate in the lab and may lose credit for that session, consistent with the professor’s policies and college safety requirements.
+
+
+
+4. Bathroom Breaks, Food and Drinks
+
+Brief bathroom breaks are permitted, but students must return promptly to resume their work. Students who are absent from the lab for an extended period without authorization or who miss required activities may receive a zero for that lab.
+
+
+
+Eating and drinking are not permitted in the laboratory at any time.
+
+
+
+5. Cell Phone Policy
+
+Cell phone distractions can create serious safety hazards in a chemistry laboratory. Professors may require students to keep their phones inside their backpacks while in the lab. If a student has an emergency or compelling personal circumstance that requires phone use, the student should quietly step outside the laboratory, address the matter, and return promptly, provided it is safe to leave the experiment unattended and the professor permits it.
+
+
+
+6. Laboratory Absences and Lowest Grade Drop
+
+There are no make-up labs for any reason. To accommodate an occasional absence due to illness, emergencies, or other unexpected circumstances, the lowest lab grade may be dropped at the end of the semester, subject to the professor’s stated attendance and participation requirements.
+
+
+
+The first missed lab may be covered by the lowest-grade drop. Any additional missed labs will receive zeros and will be included in the course average; they will not be eligible for additional drops. Students are responsible for understanding their professor’s specific attendance and grading policies.
+
+
+
+7. Lab Assignments and Late Submissions
+
+Students must complete and submit all laboratory work, assignments, and reports by the deadlines established by their professor. A grade of zero may be recorded for lab work that has not been submitted by the deadline, even if the student attended the lab session and performed the experiment. Acceptance and grading of late submissions are at the professor’s discretion; late work may not be accepted or graded.
+
+
+
+Work submitted for any portion of the lab (pre-lab, lab report, quiz, post-lab) must be the work of the individual student and not others, including non-permitted references or utilization of Artificial Intelligence (AI), regardless of whether it is done in or out of the lab. If it is determined that the work submitted is not that of the student, the assignment will not be counted for credit (grade of zero) and additional academic integrity policies may be applicable. 
+
+
+
+8. Laboratory Safety and Conduct
+
+Students must follow all laboratory safety procedures, comply with the professor’s instructions, maintain a respectful and safe working environment, and leave their work areas clean and organized.
+
+
+
+Failure to follow safety protocols may result in immediate removal from the lab without prior warning when necessary to protect students, faculty, and staff. Removal may result in a zero for that session.
+
+
+
+A comprehensive lab exam is required at the of this course. 
+
+Safety rules outlined in the Lab Safety Agreement and/or by the instructor must be always observed in the lab. 
+
+Students who do not attend a lab session cannot receive any credit for that session for any portion of their lab (report, prelab, or post lab). Next, students who do attend class and do not submit a lab report cannot earn partial credit for the lab by only submitting parts (i.e. prelab and/or post lab). 
+
+For electronic submissions of assignments via email or Canvas, students are responsible for doubling checking the upload was successfully completed prior to the due date.
+
+The Following Applies to Online Sections or Online Assignments:
+
+1. Second Camera Proctoring Protocol: Reference Guide
+
+Strictly adhere to these guidelines. Failure to follow these rules may result in a score of 50% for the first violation and zero for the following ones.
+
+
+
+2. Purpose & Overview
+
+This protocol uses your smartphone or tablet as a mandatory second camera alongside your primary computer webcam. This dual-camera setup provides a wider vantage point to protect academic integrity and verify your testing environment.
+
+
+
+3. Camera Positioning Requirements
+
+Your second camera must be placed on a stable surface (ideally plugged into a charger) and positioned to continuously capture:
+
+a. Your head and torso (check 1 and 2)
+
+b. Both of your hands (must remain visible within the screen boundaries, check 3)
+
+c. Your testing space, including your keyboard and any permitted scratch paper or calculator
+
+d. Adjust the angle of the second camera so that the content on the computer screen is clearly visible, (check 4).
+
+
+
+
+
+ Allowed vs. Prohibited Items
+
+👍 Permitted Items: Pens, pencils, and highlighters, Scientific non-graphing calculator, 
+
+Blank scratch paper (must show front and back during the room scan), periodic table and Department Approved Equation Sheet (only those posted on Canvas), Religious attire
+
+🚫 Prohibited Items: Internet/AI-enabled devices (smartwatches,smart glasses, tablets, second phones), headphones/earbuds, hats, second computer screens or screen readers (unless authorized by an ADA accommodation), AI Overlay programs (those whose purpose is to read the screen, communicate with AI or generate answers and communicate to student), extra notes/tables/books
+
+
+
+
+
+5. Environment & Co-habitants
+
+a. No other people are allowed in the room.
+
+b. If someone enters, ask them to leave immediately.
+
+c. If you must supervise someone (e.g., small children), notify your instructor ahead of time for guidance.
+
+ 
+
+6. Step-by-Step Setup Procedure
+
+a. Prepare Your Device: Ensure your iOS or Android device is fully charged and set to "Do Not Disturb.“ It’s recommended an OS update the day before of the exam.
+
+b. Launch the Exam: Open Lockdown Browser on your computer and complete the standard Webcam Check.
+
+c. Conduct the Environment Scan: Show allowed materials clearly. Hold up both sides of any blank scratch paper and show the front and back of their calculator to the webcam.
+
+Move the camera steadily across the desk surface, the floor beneath the desk, and a 360-degree view of the room so the footage is not blurry. This should be at minimum 30 seconds and should involve an oral explanation by the student of all items in the immediate testing area.
+
+End in the testing position. Return the webcam to its final testing angle with their face and shoulders clearly visible before clicking stop.
+
+Review the video below for an example of a proper environment check:
+
+https://cdnapisec.kaltura.com/index.php/extwidget/preview/partner_id/1315742/uiconf_id/30892701/entry_id/1_3nfmnu7h/embed/dynamic
+
+Briefly show your ears to ensure you are not wearing any unauthorized electronics.
+
+d. Link the Second Camera: When prompted on your computer screen, use your phone/tablet to scan the displayed QR code. This opens a web-based app (no download required).
+
+https://www.youtube.com/watch?v=BoeXRLfpYv4
+
+e. Grant Permissions: Allow camera and microphone access on your mobile browser.
+
+f. Lock Placement: Position the mobile device securely, verify the angle, click "I'm Ready," and keep the mobile browser window open and active for the duration of the test.
+
+If your device disconnects during the test, immediately consult the Respondus LockDown Browser second camera support page.
+
+
+
+7. During the Exam & Technical Policy
+
+a. Continuous Recording: The second camera records non-stop to monitor your room and prevent unauthorized material use.
+
+b. Eye Movement Policy: Avoid looking away from your computer screen or scratch paper for extended periods. Prolonged staring at other areas is restricted unless you have an ADA accommodation letter on file before the exam.
+
+c. Talking policy: Talking loudly or reading exam questions aloud is strictly prohibited during the examination. Exceptions will only be granted for students who have provided an ADA accommodation letter prior to the assessment
+
+c. Device Stability: Keep your mobile device securely positioned and continuously powered. A shifting or dying phone may trigger an automatic system flag.
+
+d. Technical Troubleshooting: If your device disconnects or errors occur, immediately refer to the official Respondus LockDown Browser second camera support page.
+
+ 
+
+8. Verification:
+
+All videos recorded by LockDown Browser may be reviewed at any time by the Chemistry Commission for Online Testing (COTT). If a violation is found, the exam grade may be adjusted accordingly. Faculty members who do not follow these guidelines may be reported to the Department Chair.
+
+
+
+Department Specific Instructor and Student Responsibilities
+Instructor and Student Responsibilities
+As your Instructor, it is my responsibility to:
+
+Provide the grading scale and detailed grading formula explaining how student grades are to be derived
+Facilitate an effective learning environment through class activities, discussions, and lectures
+Provide a description of any special projects or assignments
+Inform students of policies such as attendance, withdrawal, tardiness and make up
+Provide the course outline and class calendar which will include a description of any special projects or assignments
+Arrange to meet with individual students before and after class as required
+To be successful in this class, it is the student’s responsibility to:
+
+Attend “online” class and participate in class discussions and activities
+Read and comprehend the textbook and instructor notes
+Complete the required assignments and exams
+Practice problems
+Ask for help in a timely manner when there is a question or problem
+Keep copies of all paperwork, including this syllabus, handouts, and all assignments
+Keep up with your grades which will be posted in the Canvas Gradebook
+Attain a raw score of at least 70% on all assignments
+Take the final exam during the designated testing period
+Be aware of and comply with academic honesty policies in the HCCS Student Handbook
+
+Program-Specific Student Success Information
+Expect to spend at least twice as many hours per week outside of class as you do in class studying the course content.  Additional time will be required for written assignments.  The assignments provided will help you use your study hours wisely.  Successful completion of this course requires a combination of the following:
+
+Reading the textbook
+Attending class in person and/or online
+Completing assignments
+Participating in class activities
+There is no short cut for success in this course; it requires reading (and probably re-reading) and studying the material using the course objectives as your guide.
+
+ Instructional Materials and Resources
+Instructional Materials
+The HCC Online Bookstore provides searchable information on textbooks for all courses.  Check with your instructor before purchasing textbooks because the book might be included in your course fees.
+
+LAB book: OER (ON CANVAS)
+A Nonprogrammable scientific calculator
+A Lab coat 
+ 
+
+ Course Requirements
+Assignments, Exams, and Activities
+Types of evaluations and related weights
+Type	Weight	Topic	Notes
+Lab Assignments	80%	10 Lab Assignments	
+Exams	20%	Lab Final Exam	
+Extra Credit	1%	EGLS3 course evaluation	
+ Instructor's Practices and Procedures
+Incomplete Policy
+In order to receive a grade of Incomplete (“I”), a student must have completed at least 85% of the work in the course. In all cases, the instructor reserves the right to decline a student’s request to receive a grade of Incomplete.
+
+Missed Assignments/Make-Up Policy
+NO LATE ASSIGNMENTS WILL BE ACCEPTED -- All assignments must be submitted by the posted deadlines. This policy is necessary to ensure fairness to students who complete and submit their assignments on time.
+
+Academic Integrity
+You are expected to be familiar with the University's Policy on Academic Honesty, found in the catalog. Students are responsible for conducting themselves with honor and integrity in fulfilling course requirements. Disciplinary proceedings may be initiated by the college system against a student accused of scholastic dishonesty. Penalties can include a grade of "0" or "F" on the particular assignment, failure in the course, academic probation, or even dismissal from the college Penalties and/or disciplinary proceedings may be initiated by College System officials against a student accused of scholastic dishonesty.  Student who is caught cheating will receive a grade of zero for that exam or Lab Assignment with no exceptions and may be administratively withdrawn from the class. “Scholastic dishonesty”: includes, but is not limited to, cheating on a test, plagiarism, and collusion. There is a Zero tolerance for any type of academic dishonesty.  Please see the following link for further information: Student Handbook
+
+Here’s the link to the HCC information about academic integrity (Scholastic Dishonesty and Violation of Academic Scholastic Dishonesty and Grievance):
+
+https://www.hccs.edu/about-hcc/procedures/student-rights-policies--procedures/student-procedures/
+
+Here’s the link to the HCC information about academic integrity (Scholastic Dishonesty and Violation of Academic Scholastic Dishonesty and Grievance):
+
+https://www.hccs.edu/about-hcc/procedures/student-rights-policies--procedures/student-procedures/
+
+Attendance Procedures
+It is recommended that you log onto Canvas daily for messages, announcements, and exam submissions. Please pay particular attentions to lab reports submission due dates because there is no make-up!
+
+There will be point deduction for tardiness (>15 min), early departure without finishing the lab or instructor’s approval, not cleaning up the lab benches and hoods, dumping chemicals in sinks/trash cans, excessive chemical usage, and safety violations. Each student should arrive at the lab on time and in proper lab attire, with his or her lab manual and come prepared. After 30 minutes, the lab door will be shut and no admittance will be possible.
+
+Last Day to withdraw: March 30 by 4:30 pm
+
+Instructor’s Course-Specific Information
+Lab Policies for CHEM 1111
+
+
+There will be 10 experiments that are each graded on a 100 point scale. The average of all the 10 assignments will count towards 80% of your overall course grade. See syllabus for schedule of experiments. Experiments will be performed in groups of three to four students. Students should arrive at the lab on time with their lab manual. Students are required to read through the experiment and complete the selected pre-lab assignment in order to be able to participate in each experiment. 
+
+
+There will be 10 points deduction for tardiness (>15 min), early departure without finishing the lab or instructor’s approval, not cleaning up the lab benches and hoods, dumping chemicals in sinks/trash cans, excessive chemical usage, and safety violations. Each student should arrive at the lab on time and in proper lab attire, with his or her lab manual and come prepared. The laboratory door will be closed 30 minutes after the scheduled start time. No students will be admitted after that point.
+
+
+You are required to submit the entire lab report electronically, including the selected pre-lab questions, selected post-lab questions, and completed report sheets. Complete all answers in your lab manual as usual. After finishing the lab report, scan every page of your completed work and combine all pages into a single PDF file using Google Drive. Once your PDF is ready, go to Canvas and click Assignments in the left-hand navigation menu, or select the specific lab assignment you need to submit. Upload and submit your PDF file to the corresponding assignment. Make sure your submission includes all required pages and that the scanned work is clear and legible.
+
+Note: The Google Drive app allows you to scan multiple pages and automatically combine them into a single PDF file. To do this, open the app and select the Scan icon in the bottom-right corner. Once the PDF is created, upload it to Google Drive and download it to your computer so you can submit it through Canvas.
+
+
+Each lab report must be completed individually--no copying. Any copied lab report will be given a grade of zero (0) for all parties involved. The lab report should be turned in a week after it is finished. NO LATE ASSIGNMENTS WILL BE ACCEPTED -- All assignments must be submitted by the posted deadlines. This policy is necessary to ensure fairness to students who complete and submit their assignments on time.
+
+
+Lab safety will be reviewed before the first lab. Each student will then sign a statement affirming his or her commitment to following safe procedures in the laboratory and turn the form into the instructor. Be especially aware of the need for adequate eye protection and proper dress in the laboratory. 
+Safety goggles must be worn at all times during the laboratory period 
+No food or drinks are allowed in the lab 
+Open-toed shoes and shorts should not be worn in the lab 
+Lab coat is required in the lab 
+Admission to the lab may be denied for violation of any of these rules
+
+
+There is a lab final exam at the end of the semester, with the exam counting for 20% of the course grade. The questions are based on the principles and calculations that you used to finish the lab reports. Exams are to be taken without collaboration with other people or reference materials. Exam formula sheet and periodic table will be provided in the exam. 
+
+
+
+
+
+Laboratory Attendance and
+Missed Lab Policy
+ 
+
+According to departmental policy, no make-up labs are permitted. students must be physically present during the scheduled lab session to collect experimental data and receive credit for the corresponding lab report. Attendance will be taken at the beginning of each lab session. Students who are absent will receive a zero (0) for that experiment.
+
+
+
+Laboratory experiments are designed as team-based activities, with approximately 3–4 students working together as a team. Every student is expected to be physically present and actively participate in the experimental procedures to gain hands-on laboratory experience. If students who do not attend a lab session could simply obtain the experimental data from a team member and complete the lab report independently, each team would only need to send one student to perform the experiment while the remaining members used the shared data to complete their reports. This would defeat the purpose of the laboratory experience, which requires each student to actively participate in the experiments and gain hands-on experience. Therefore, simply obtaining data from a team member and completing the lab report independently does not fulfill the laboratory attendance requirement and will not be accepted for credit, in accordance with departmental policy.
+
+
+
+One Lowest Lab Grade Dropped: The department allows each student to drop their lowest lab grade during the semester. Therefore, if you miss one lab session, you may complete the Exp. 11 – Percent Yield Paper Lab as an alternative assignment. Your missed lab grade of zero (0) will then be dropped as your lowest lab grade. This option applies to only ONE missed lab during the semester. Any additional missed lab sessions will receive a grade of zero (0) and will not be eligible for replacement or additional make-up work.
+
+
+
+Exp. 11 – Percent Yield Paper Lab Instructions:
+
+The instructions for Exp. 11 are posted in the 2/26 module on Canvas. Download the four-page assignment, complete all four questions at the end, and show all detailed calculation steps to receive full credit. Submit the completed assignment as a regular lab report by the posted deadline.
+
+
+
+Important Reminder About the Lab Final Exam:
+
+The material covered in all regularly scheduled laboratory experiments will be included in the Lab Final Exam. However, Exp. 11 – Percent Yield Paper Lab will NOT be included in the Lab Final Exam, because it is an alternative assignment intended only for students who need to miss one regular lab session. Not all students will complete Exp. 11. Therefore, you are strongly encouraged to attend every regularly scheduled lab session. Although the one-lab drop policy provides some flexibility, missing a regular lab means you will miss both the hands-on experience and the opportunity to learn the material covered during that experiment. Completing Exp. 11 does not replace the missed laboratory experience or cover the material tested on the Lab Final Exam. If you miss a lab, you are responsible for independently reviewing the corresponding lab handout and learning the material to ensure that you are adequately prepared for the Lab Final Exam.
+
+
+
+Devices
+A Nonprogrammable scientific calculator is required in this course. 
+
+Faculty-Specific Information Regarding Canvas
+This course section will use Canvas (https://eagleonline.hccs.edu) to supplement in-class assignments, exams, and activities.  
+
+All of the course supporting Laboratory Materials are uploaded on Canvas course modules, including demonstration videos and instructions on how to finish your lab reports. 
+
+HCCS Open Lab locations may be used to access the Internet and Canvas.  For best performance, Canvas should be used on the current or first previous major release of Chrome, Firefox, Edge, or Safari. Because it's built using web standards, Canvas runs on Windows, Mac, Linux, iOS, Android, or any other device with a modern web browser. 
+
+Canvas only requires an operating system that can run the latest compatible web browsers. Your computer operating system should be kept up to date with the latest recommended security updates and upgrades.  
+
+ 
+
+ 
+
+Social Justice Statement
+Houston Community College is committed to furthering the cause of social justice in our community and beyond. HCC does not discriminate on the basis of race, color, religion, sex, gender identity and expression, national origin, age, disability, sexual orientation, or veteran status. I fully support that commitment and, as such, will work to maintain a positive learning environment based upon open communication, mutual respect, and non-discrimination. In this course, we share in the creation and maintenance of a positive and safe learning environment. Part of this process includes acknowledging and embracing the differences among us in order to establish and reinforce that each one of us matters.  I appreciate your suggestions about how to best maintain this environment of respect. If you experience any type of discrimination, please contact me and/or the Office of Institutional Equity at 713-718-8271.
+
+ 
+ HCC Policies and Information
+HCC Grading System
+HCC uses the following standard grading system:
+
+Grade
+
+Grade Interpretation
+
+Grade Points
+
+A
+
+Excellent (90-100)
+
+4
+
+B
+
+Good (80-89)
+
+3
+
+C
+
+Fair (70-79)
+
+2
+
+D
+
+Passing (60-69), except in developmental courses.
+
+1
+
+F
+
+Failing (59 and below)
+
+0
+
+FX
+
+Failing due to non-attendance
+
+0
+
+W
+
+Withdrawn
+
+0
+
+I
+
+Incomplete
+
+0
+
+AUD
+
+Audit
+
+0
+
+IP
+
+In Progress. Given only in certain developmental courses. A student must re-enroll to receive credit.
+
+0
+
+COM
+
+Completed. Given in non-credit and continuing education courses.
+
+0
+
+All grade points listed in the table above are per semester hour.
+
+Note that most Health Sciences programs do not use the grading scale listed above. Program-specific grading scales can be found in the specific program handbook or course syllabus. For questions related to grading scales, students may contact the Dean of the College of Health Sciences or their Program Director.
+
+Link to Policies in Catalog and Student Handbook
+Here’s the link to the HCC Catalog and Student Handbook: HCC Catalog
+
+In it you will find information about the following:
+
+Academic Information
+Academic Support
+Attendance, Repeating Courses, and Withdrawal
+Career Planning and Job Search
+Childcare
+Ability Support Services
+Electronic Devices
+Equal Educational Opportunity
+Financial Aid TV (FATV)
+General Student Complaints
+Grade of FX
+Incomplete Grades
+International Student Services
+Health Awareness
+Libraries/Bookstore
+Police Services & Campus Safety
+Student Life at HCC
+Student Rights and Responsibilities
+Student Services
+Testing
+Transfer Planning
+Veteran Services
+Link to HCC Academic Integrity Statement
+HCC Student Conduct (scroll down to subsections)
+
+Campus Carry Link
+Here’s the link to the HCC information about Campus Carry:
+
+HCC Campus Carry
+
+HCC Email Policy
+When communicating via email, HCC requires students to communicate only through the HCC email system to protect your privacy. If you have not activated your HCC student email account, you can go to HCC Eagle ID and activate it now. You may also use Canvas Inbox to communicate.
+
+Office of Equal Opportunity and Title IX
+Use the following link to access the HCC Office of Equal Opportunity and Title IX:
+
+HCC OEO Title IX
+
+Ability Services
+HCC strives to make all learning experiences as accessible as possible. If you anticipate or experience academic barriers based on your disability (including long and short term conditions, mental health, chronic or temporary medical conditions), please meet with a campus Abilities Counselor as soon as possible in order to establish reasonable accommodations. Reasonable accommodations are established through an interactive process between you, your instructor(s) and Ability Services. It is the policy and practice of HCC to create inclusive and accessible learning environments consistent with federal and state law. For more information, please go to the following website: HCC Accommodations
+
+Title IX
+Houston City College is committed to cultivating an environment free from inappropriate conduct of a sexual or gender-based nature including sex discrimination, sexual assault, sexual harassment, and sexual violence. Sex discrimination includes all forms of sexual and gender-based misconduct and violates an individual’s fundamental rights and personal dignity. Title IX prohibits discrimination on the basis of sex-including pregnancy and parental status in educational programs and activities. If you require an accommodation due to pregnancy please contact an Abilities Services Counselor. The Director of EEO/Compliance is designated as the Title IX Coordinator and Section 504 Coordinator. All inquiries concerning HCC policies, compliance with applicable laws, statutes, and regulations (such as Title VI, Title IX, and Section 504), and complaints may be directed to:
+
+Sandra Jacobson, J.D., M.Ed., SHRM-SCP Interim Director of EEO and Compliance/Title IX and ADA/Section 504 Coordinator Office of Equal Opportunity and Title IX
+
+3100 Main, 7th Floor
+
+Houston, TX 77002
+
+713.718.8271
+hcc.oeotix@hccs.edu 
+HCC OEO Title IX Website
+
+Mandatory Reporters
+Under Texas Education Code 51.252 (formerly known as Senate Bill 212), HCC Instructors are mandatory reporters of sexual harassment, dating violence (domestic violence), sexual assault, and stalking. All instructors are required by law to report to the College’s Title IX coordinator or Deputy Title IX coordinator all reports disclosed to them relating to sexual harassment, dating violence (domestic violence), sexual assault, and stalking alleged to have been committed by or against a person who was a student enrolled at or an employee of the institution at the time of the incident. Instructors are required by law to include all the information they know about the incident, including the name of the student(s), in the report to the College’s Title IX coordinator or deputy Title IX coordinator.
+
+Office of the Dean of Students
+Contact the office of the Dean of Students to seek assistance in determining the correct complaint procedure to follow or to identify the appropriate academic dean or supervisor for informal resolution of complaints.
+
+HCC Dean of Students
+
+Student Success
+Expect to spend at least twice as many hours per week outside of class as you do in class studying the course content. Additional time will be required for written assignments. The assignments provided will help you use your study hours wisely. Successful completion of this course requires a combination of the following:
+
+Reading the textbook
+Attending class in person and/or online
+Completing assignments
+Participating in class activities
+There is no short cut for success in this course; it requires reading (and probably re-reading) and studying the material using the course objectives as a guide.
+
+Canvas Learning Management System
+Canvas is HCC’s Learning Management System (LMS), and can be accessed at the following URL:
+
+HCC Eagle Online - Canvas
+
+HCCS Open Lab locations may be used to access the Internet and Canvas. For best performance, Canvas should be used on the current or first previous major release of Chrome, Firefox, Edge, or Safari. Because it's built using web standards, Canvas runs on Windows, Mac, Linux, iOS, Android, or any other device with a modern web browser. 
+
+Canvas only requires an operating system that can run the latest compatible web browsers. Your computer operating system should be kept up to date with the latest recommended security updates and upgrades.  
+
+ 
+
+HCC Online Information and Policies
+Here is the link to information about HCC Online classes, which includes access to the required Online Information Class Preview for all fully online classes: HCC Online
+
+Scoring Rubrics, Sample Assignments, etc.
+Look in Canvas for the scoring rubrics for assignments, samples of class assignments, and other information to assist you in the course:  HCC Eagle Online - Canvas
+
+Instructor and Student Responsibilities
+As your Instructor, it is my responsibility to:
+
+Provide the grading scale and detailed grading formula explaining how student grades are to be derived
+Facilitate an effective learning environment through learner-centered instructional techniques
+Provide a description of any special projects or assignments
+Inform students of policies such as attendance, withdrawal, tardiness, and making up assignments
+Provide the course outline and class calendar that will include a description of any special projects or assignments
+Arrange to meet with individual students during office hours, and before and after class as required
+As a student, it is your responsibility to:
+
+Attend class in person and/or online
+Participate actively by reviewing course material, interacting with classmates, and responding promptly in your communication with me
+Read and comprehend the textbook
+Complete the required assignments and exams
+Ask for help when there is a question or problem
+Keep copies of all paperwork, including this syllabus, handouts, and all assignments
+Be aware of and comply with academic honesty policies in the HCCS Student Handbook
+Sensitive or Mature Course Content
+In this college-level course, we may occasionally discuss sensitive or mature content. All members of the classroom environment, from your instructor to your fellow students, are expected to handle potentially controversial subjects with respect and consideration for one another’s varied experiences and values.
+
+EGLS3
+The EGLS3 (Evaluation for Greater Learning Student Survey System) will be available for most courses near the end of the term but before finals. Results are confidential and will be available to faculty and division chairs after the end of the term, after grades are due. Confidential means that responses to the survey will not be associated with your identity when provided to the faculty.
+
+Link to HCC EGLS3
+
+Housing and Food Assistance for Students
+If you are experiencing any hardship related to food, shelter, mental health, or other basic needs areas, please visit the Basic Needs page for resources (HCC Cares). You have the option to take the Basic Needs Questionnaire and ask to be contacted by a counselor for additional assistance or support (HCC Basic Needs). Furthermore, please notify the professor if you are comfortable doing so.
+
+Student Resources
+Tutoring
+HCC provides free and convenient academic support, in a large variety of subjects, to HCC students in both an online environment and in-person on campus. Tutoring is provided by HCC personnel in order to ensure that it is appropriate. Visit the HCC Tutoring Services website for more information at HCC Tutoring.
+
+Libraries
+The HCC Library System consists of 9 libraries and 6 Electronic Resource Centers (ERCs) that are inviting places to study and collaborate on projects. Librarians are available both at the libraries and online to show you how to locate and use the resources you need. The libraries maintain a large selection of electronic resources as well as collections of books, magazines, newspapers, and audiovisual materials. The portal to all libraries’ resources and services is the HCCS library web page at HCC Library.
+
+Supplementary Instruction
+Supplemental Instruction is an academic enrichment and support program that uses peer-assisted study sessions to improve student retention and success in historically difficult courses. Peer Support is provided by students who have already succeeded in completion of the specified course, and who earned a grade of A or B.  Find details at HCC Supplemental Instruction
+
+Basic Needs Resources:
+HCC Cares Basic Needs Resources
+
+Student Basic Needs Application:
+HCC Basic Needs
+
+Instructional Modalities
+HCC offers many options for learning modalities and information may be obtained at HCC College Your Way.
+
+All students, regardless of their selected learning options, will still have access to the support available to help with their success, including tutoring, student life, basic needs support, career and employment services, counseling and ability services, and supplemental instruction. HCC also provides financial aid options. 
+
+In-Person (P)
+In-Person gives students the opportunity to participate in class in person.  
+
+Online on a Schedule (WS)
+Online on a Schedule allows students to take classes online, but at scheduled dates and times. Instead of visiting the campus for class, students log into the class online at the specified time they selected during registration. This gives students a safe and flexible learning option that allows for more interaction with professors and classmates without coming to campus. Access to a computer and WIFI are necessary to complete this class successfully.
+
+Online Anytime (WW)
+Online Anytime gives students the flexibility to complete coursework throughout the semester at times that works best for them. When a student enrolls in Online Anytime at the beginning of a semester, the course instructor will share pre-determined deadlines and requirements, along with the syllabus and full details of all assignments that must be completed to successfully finish the course. This option-most like a traditional online course -gives students the flexibility of completing coursework without visiting the campus. Access to a computer and WIFI is necessary to complete this class successfully.
+
+Hybrid (H)
+Hybrid provides students the opportunity to attend a lecture class meeting half-time in person and half-time remotely. 
+
+Hybrid Lab (HL)
+Hybrid Lab-Based courses will be conducted in person and remotely, allowing HCC students access to essential hands-on, skills-based learning experiences needed for success.   
+
+Copyright Statement
+In order to uphold the integrity of the academic environment and protect and foster a cohesive learning environment for all, HCC prohibits the unauthorized use of course materials. Materials shared in this course are based on my professional knowledge and experience as an instructor and are presented in an educational context for the students in the course. Authorized use of course materials is limited to personal study or educational uses. Material should not be shared, distributed, or sold outside the course without permission. Students are also explicitly forbidden in all circumstances from plagiarizing or appropriating course materials. This includes but is not limited to publicly posting quizzes, essays, or other materials. This prohibition extends not only during this course, but after. Sharing of the materials in any context will be a violation of the HCC Student Code of Conduct and may subject the student to discipline, as well as any applicable civil or criminal liability. Consequences for unauthorized sharing, plagiarizing, or other methods of academic dishonesty may range from a 0 on the specified assignment and/or up to expulsion from Houston City College. Questions about this policy may be directed to me, your instructor, or to the Manager of Student Conduct and Academic Integrity.
+
+Unauthorized Disclosure
+"Unauthorized disclosure" occurs when any student provides instructional materials and/or assessments to other students in violation of a clear prohibition by the instructor. Examples include: posting assessment items to online sites such as Chegg or CourseHero; asking exam questions in forums like Reddit or Yahoo Answers; discussions of confidential question using Wechat or GroupMe, etc. 
+
+Our Vision
+Houston City College will deliver relevant, high-quality education and training, ensuring success for all students, our community, economy and beyond.
+
+ Course Calendar
+ 
+Date
+
+Course Schedule
+
+1/15
+
+Orientation & Syllabus 
+
+1/22
+
+Lab Safety
+
+1/29
+
+Exp. 1
+
+2/5
+
+Exp. 2
+
+2/12
+
+Exp. 3
+2/19
+
+Exp. 4
+
+2/26
+
+No Class  (Exp.11 (Paper Lab))
+
+3/5
+
+Exp. 5
+
+3/12
+
+No Class (Spring Break)
+
+3/19
+
+Exp. 6
+
+3/26
+
+No Class (Spring Holiday)  
+
+4/2
+
+Exp. 7
+
+4/9
+
+Exp. 8
+
+4/16
+
+No Class (Teacher Conference)
+
+4/23
+
+Exp. 10;  Lab Final Exam Review 
+
+4/30
+
+Lab FINAL EXAM
+
+ 
+Syllabus Modifications
+The instructor reserves the right to modify the syllabus at any time during the semester and will promptly notify students in writing, typically by e-mail, of any such changes.
+
+ Additional Information
+Departmental/Program Information
+Please visit the chemistry program page for more about our degree offering, requirements, employment prospects and more.
+
+https://www.hccs.edu/programs/areas-of-study/science-technology-engineering--math/chemistry/
+
+ 
+
+Process for Expressing Concerns about the Course
+If you have concerns about any aspect of this course, please reach out to your instructor for assistance first. If your instructor is not able to assist you, then you may wish to contact the Department Chair. 
+
+Dr. Grace Zoorob, hcc.chemistry@hccs.edu; 713-718-5776
+
+
+ 
+
+Times are America/Chicago | 1:18 PM
+© 2026
