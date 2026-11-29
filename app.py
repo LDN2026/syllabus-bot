@@ -222,7 +222,7 @@ else:
             ),
         }]
     if sugg_key not in st.session_state:
-        if {course_name} = "General Chemistry I Lab (CHEM 1111)":
+        if course_name == "General Chemistry I Lab (CHEM 1111)":
             st.session_state[sugg_key] = current_course.get("starters", CHEM_1111_STARTERS)
         else:
             st.session_state[sugg_key] = current_course.get("starters", DEFAULT_STARTERS)
