@@ -7,9 +7,9 @@ import streamlit as st
 
 st.set_page_config(page_title="Mr. Syllabi", layout="centered")
 
-# 1. Lock Student View to the course in the URL (defaults to chem1412)
 course_id = st.query_params.get("course", "chem1412").lower()
 
+# Two different Starters for Lab and Normal courses
 DEFAULT_STARTERS = [
     "When is the first homework due?",
     "What is the late work policy?",
@@ -53,11 +53,9 @@ client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 SECRET_PIN = st.secrets.get("PROF_PIN", "731228")
 
 
-# 2. Shared memory storing a SEPARATE list of questions for EACH course
 @st.cache_resource
 def get_all_logs():
     return {}
-
 
 all_logs = get_all_logs()
 if locked_id not in all_logs:
@@ -78,7 +76,6 @@ if st.session_state.prof_unlocked:
             st.session_state.prof_unlocked = False
             st.rerun()
 
-    # Dynamic switcher: defaults to the course she unlocked from, but can switch to any class!
     course_keys = list(COURSES.keys())
     selected_course = st.selectbox(
         "Manage Course:",
@@ -99,7 +96,7 @@ if st.session_state.prof_unlocked:
         ["✉️ Email Drafter", "📊 Question Analytics"]
     )
 
-    # --- MODULE 1: EMAIL DRAFTER ---
+    # --- EMAIL DRAFTER ---
     with prof_tab1:
         student_email = st.text_area(
             "Paste the student's email here:", height=140
@@ -145,7 +142,7 @@ if st.session_state.prof_unlocked:
             st.success("Copy-pasteable reply:")
             st.code(reply.text, language=None)
 
-    # --- MODULE 2: DYNAMIC COURSE ANALYTICS ---
+    # --- DYNAMIC COURSE ANALYTICS ---
     with prof_tab2:
         st.metric(
             f"Total Questions ({selected_course.upper()})", len(admin_log)
@@ -228,7 +225,6 @@ else:
             st.session_state[sugg_key] = current_course.get("starters", DEFAULT_STARTERS)
 
 
-    # Make the suggestion buttons small (scoped to the suggestion container only)
     st.markdown(
         """
         <style>
@@ -252,7 +248,6 @@ else:
     )
 
     def queue_question(q):
-        # Runs BEFORE the rerun when a suggestion button is clicked
         st.session_state.pending_q = q
 
     def suggest_followups(history, answer):
@@ -271,7 +266,7 @@ else:
         Rules:
         - Each must be answerable using ONLY the syllabus below.
         - Each must be self-contained (make sense without the previous chat).
-        - Each must be under 12 words.
+        - Each must be under 10 words.
         - Do not repeat or rephrase any question the student already asked.
         Return a JSON array of exactly 2 strings.
 
@@ -294,7 +289,7 @@ else:
             ]
             return suggestions[:2]
         except Exception:
-            return []  # fail quietly; buttons just won't update
+            return []
 
     def answer_question(prompt):
         all_logs[locked_id].append({
@@ -315,7 +310,7 @@ else:
             st.session_state[chat_key].append(
                 {"role": "assistant", "content": response.text}
             )
-            # All of this student's questions so far (newest last)
+
             history = [
                 m["content"]
                 for m in st.session_state[chat_key]
@@ -327,7 +322,7 @@ else:
 
     st.subheader(f"🧪 Mr. Syllabi ({locked_id.upper()})")
 
-    # Reserve layout positions first, fill them after processing
+
     chat_box = st.container(height=400, border=True)
     sugg_box = st.container(key="sugg_box")
     typed = st.chat_input("Ask Mr. Syllabi a question...")
@@ -336,7 +331,6 @@ else:
         st.session_state.prof_unlocked = True
         st.rerun()
 
-    # A button click takes priority; otherwise use what was typed
     prompt = st.session_state.pop("pending_q", None) or typed
     if prompt:
         answer_question(prompt)
