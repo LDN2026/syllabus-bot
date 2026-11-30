@@ -22,6 +22,12 @@ CHEM_1111_STARTERS = [
     "What is the late work policy?"
 ]
 
+CHEM_1412_STARTERS = [
+    "When is the first lab report due?",
+    "What if I miss a lab?",
+    "What is the late work policy?"
+]
+
 COURSES = {
     "chem1111": {
         "name": "General Chemistry I Lab (CHEM 1111)",
@@ -221,6 +227,8 @@ else:
     if sugg_key not in st.session_state:
         if course_name == "General Chemistry I Lab (CHEM 1111)":
             st.session_state[sugg_key] = current_course.get("starters", CHEM_1111_STARTERS)
+        elif course_name == "General Chemistry II (CHEM 1412)":
+            st.session_state[sugg_key] = current_course.get("starters", CHEM_1412_STARTERS)
         else:
             st.session_state[sugg_key] = current_course.get("starters", DEFAULT_STARTERS)
 
