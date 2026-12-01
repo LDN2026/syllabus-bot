@@ -187,8 +187,7 @@ Students are responsible for understanding their professor’s specific attendan
 
 7. Lab Assignments and Late Submissions
 
-Students must complete and submit all laboratory work, assignments, and reports by the deadlines established by their professor. A grade of zero may be recorded for lab work that has not been submitted by the deadline, even if the student attended the lab session and performed the experiment. Acceptance and grading of late submissions are at the professor’s discretion; late work may not be accepted or graded.
-
+Students must complete and submit all laboratory work, assignments, and reports by the deadlines established by their professor. A grade of zero may be recorded for lab work that has not been submitted by the deadline, even if the student attended the lab session and performed the experiment. 
 
 
 Work submitted for any portion of the lab (pre-lab, lab report, quiz, post-lab) must be the work of the individual student and not others, including non-permitted references or utilization of Artificial Intelligence (AI), regardless of whether it is done in or out of the lab. If it is determined that the work submitted is not that of the student, the assignment will not be counted for credit (grade of zero) and additional academic integrity policies may be applicable. 
